@@ -1,0 +1,521 @@
+FarmerID,District,Mandal,Crop,Season,FarmerAge,LandAcres,SoilType,WaterAvailability,BorewellCount,RainfallMM,TemperatureC,SeedCost,FertilizerCost,LaborCost,TransportCost,ExpectedRevenue,ExpectedCost,ExpectedProfit,MarketDemandScore,HistoricalSuccessScore,MarketSaturationScore,WaterStressIndex,CropOpportunityScore,AlternativeCrop,RiskLevel
+1001,Srikakulam,Rural South,Paddy,Kharif,59,10.0,Alluvial,High,3,425,25,5976,6070,12164,5811,92098,59256,32842,68,61,83,Low,50.25,Paddy,High
+1002,Srikakulam,Urban,Paddy,Rabi,43,8.9,Loamy,High,2,1133,28,12055,14029,8349,3519,88893,88878,15,77,55,88,Low,49.8,Chilli,High
+1003,Srikakulam,Rural North,Paddy,Kharif,57,2.4,Alluvial,High,2,752,35,23918,9300,28087,3139,165791,35695,130096,89,89,47,Low,78.2,Paddy,Low
+1004,Srikakulam,Rural North,Paddy,Rabi,32,10.3,Red,Medium,2,1191,35,11865,11748,27997,13199,172108,60512,111596,66,79,57,Low,63.65,Maize,Medium
+1005,Srikakulam,Rural South,Paddy,Kharif,65,9.5,Black,High,2,575,25,12505,4051,15336,8572,81417,90589,-9172,84,72,80,Low,60.6,Millets,Medium
+1006,Srikakulam,Rural North,Maize,Kharif,37,1.9,Alluvial,High,4,980,32,24155,17038,24121,8543,87869,95435,-7566,85,84,49,Low,74.45,Red Gram,Medium
+1007,Srikakulam,Urban,Maize,Rabi,60,4.1,Loamy,High,0,541,36,17504,18337,22338,6119,71915,36175,35740,67,64,80,Low,51.85,Paddy,High
+1008,Srikakulam,Urban,Maize,Rabi,22,10.5,Alluvial,High,2,517,40,10854,19635,8486,12244,160741,74587,86154,67,73,67,Low,58.9,Millets,High
+1009,Srikakulam,Rural South,Maize,Kharif,60,12.8,Black,High,2,919,39,5638,6665,16894,7038,80032,79009,1023,70,89,89,Low,58.95,Cotton,High
+1010,Srikakulam,Urban,Maize,Kharif,64,1.8,Red,Low,3,980,29,13685,16865,11940,10835,155932,93699,62233,64,89,89,Low,56.85,Cotton,High
+1011,Srikakulam,Urban,Groundnut,Kharif,43,11.0,Alluvial,High,0,808,31,24282,10216,5235,3163,117422,97839,19583,88,62,55,Low,66.0,Paddy,Medium
+1012,Srikakulam,Rural South,Groundnut,Kharif,58,4.2,Red,Medium,4,432,39,12962,18498,18338,5119,127391,61195,66196,77,86,53,Low,71.15,Maize,Medium
+1013,Srikakulam,Rural North,Groundnut,Rabi,28,2.4,Loamy,Medium,1,841,30,11232,17700,9593,8912,113883,91213,22670,63,61,43,Low,60.5,Groundnut,Medium
+1014,Srikakulam,Urban,Groundnut,Kharif,37,4.9,Loamy,Low,1,655,37,20913,18773,12004,8570,165909,42833,123076,63,89,93,Low,55.3,Paddy,High
+1015,Srikakulam,Rural South,Groundnut,Rabi,31,3.3,Alluvial,Medium,1,402,33,12133,4916,23978,14054,162769,89638,73131,78,82,84,Low,60.8,Paddy,Medium
+1016,Srikakulam,Urban,Cotton,Kharif,26,11.5,Loamy,Low,4,458,26,12707,16230,8928,11333,125909,99615,26294,70,58,72,Low,53.2,Cotton,High
+1017,Srikakulam,Rural South,Cotton,Rabi,37,9.1,Red,High,2,440,36,9288,12830,19982,7180,114948,98522,16426,80,71,53,Low,66.95,Maize,Medium
+1018,Srikakulam,Rural North,Cotton,Kharif,37,1.1,Red,High,2,1036,33,10169,17358,22800,13526,69602,57938,11664,92,71,48,Low,72.65,Millets,Medium
+1019,Srikakulam,Urban,Cotton,Kharif,57,9.6,Red,High,1,1069,32,14232,9901,28514,7617,147538,69240,78298,66,63,56,Low,58.35,Cotton,High
+1020,Srikakulam,Rural North,Cotton,Kharif,22,10.6,Loamy,High,2,670,28,13583,8294,29288,9239,92914,36658,56256,65,95,67,Low,65.9,Chilli,Medium
+1021,Srikakulam,Urban,Millets,Rabi,30,8.9,Black,Low,0,514,33,16948,4307,16724,5441,131511,34722,96789,83,92,75,Low,68.75,Cotton,Medium
+1022,Srikakulam,Urban,Millets,Rabi,23,10.3,Loamy,High,1,762,34,18491,11131,13742,4608,141351,50257,91094,75,65,91,Low,51.7,Maize,High
+1023,Srikakulam,Urban,Millets,Kharif,23,6.4,Black,Medium,1,439,36,15756,12129,7274,14670,86158,90332,-4174,82,74,92,Low,57.0,Millets,High
+1024,Srikakulam,Rural North,Millets,Kharif,28,5.9,Alluvial,Medium,4,921,37,16327,13278,19299,11932,63617,45118,18499,76,66,77,Low,56.6,Maize,High
+1025,Srikakulam,Rural South,Millets,Kharif,45,6.4,Alluvial,Low,3,990,26,15819,13286,26737,4041,65817,87154,-21337,60,88,91,Low,54.5,Millets,High
+1026,Srikakulam,Rural North,Red Gram,Rabi,65,8.1,Alluvial,Medium,1,1082,33,18306,3013,14957,6700,112743,68752,43991,95,63,52,Low,69.7,Cotton,Medium
+1027,Srikakulam,Rural North,Red Gram,Kharif,64,7.0,Alluvial,High,0,993,33,21890,13983,8060,14306,120946,87905,33041,88,68,72,Low,63.0,Cotton,Medium
+1028,Srikakulam,Urban,Red Gram,Rabi,48,10.4,Black,Low,4,630,30,17582,19199,18095,5997,63201,36057,27144,75,85,79,Low,62.3,Groundnut,Medium
+1029,Srikakulam,Rural South,Red Gram,Kharif,29,10.2,Loamy,Low,3,405,28,20225,13397,29748,9251,88683,53053,35630,93,84,43,Low,79.05,Chilli,Low
+1030,Srikakulam,Urban,Red Gram,Rabi,55,12.6,Black,Medium,3,961,31,13998,17413,7538,13690,157472,92216,65256,88,71,88,Low,59.25,Millets,High
+1031,Srikakulam,Urban,Chilli,Kharif,26,4.3,Red,Medium,3,743,37,15842,18267,18624,3020,78136,49769,28367,74,79,84,Low,58.35,Cotton,High
+1032,Srikakulam,Rural North,Chilli,Rabi,48,12.7,Red,High,4,798,31,20998,10190,13943,9140,172293,79857,92436,90,55,62,Low,62.15,Sugarcane,Medium
+1033,Srikakulam,Rural South,Chilli,Kharif,47,1.4,Loamy,High,4,744,24,7750,17044,9446,9564,154919,51632,103287,89,63,79,Low,59.5,Groundnut,High
+1034,Srikakulam,Rural North,Chilli,Rabi,27,1.7,Black,Medium,3,788,24,22675,4706,16467,5673,119598,72840,46758,81,79,57,Low,68.9,Maize,Medium
+1035,Srikakulam,Urban,Chilli,Kharif,52,11.9,Red,Low,0,1067,30,20238,11396,17087,4749,92411,56130,36281,61,94,49,Low,69.55,Maize,Medium
+1036,Srikakulam,Rural North,Sugarcane,Rabi,34,11.9,Red,Medium,0,567,31,8339,12882,27421,11837,135849,33365,102484,79,91,83,Low,64.6,Maize,Medium
+1037,Srikakulam,Rural South,Sugarcane,Rabi,22,12.1,Alluvial,Low,3,979,39,8458,17205,16868,12413,129827,86148,43679,83,59,72,Low,58.1,Sugarcane,High
+1038,Srikakulam,Rural South,Sugarcane,Rabi,42,10.9,Alluvial,Low,1,845,26,14139,17771,12990,14295,140728,93372,47356,89,82,92,Low,62.25,Sugarcane,Medium
+1039,Srikakulam,Urban,Sugarcane,Rabi,38,9.0,Alluvial,Medium,2,1084,32,24534,12052,23212,2166,63761,94789,-31028,80,66,71,Low,59.8,Cotton,High
+1040,Srikakulam,Urban,Sugarcane,Kharif,40,2.2,Loamy,Medium,1,1137,36,12972,13033,26756,11528,132768,61499,71269,90,86,68,Low,71.2,Red Gram,Medium
+1041,Vizianagaram,Rural North,Paddy,Rabi,36,7.6,Loamy,Medium,0,943,30,15339,6917,29342,10779,157771,73357,84414,82,84,57,Low,71.0,Groundnut,Medium
+1042,Vizianagaram,Urban,Paddy,Rabi,36,3.7,Alluvial,Medium,2,1156,29,14904,3463,28200,10751,154972,98765,56207,78,61,93,Low,50.75,Groundnut,High
+1043,Vizianagaram,Urban,Paddy,Rabi,52,4.8,Alluvial,High,3,455,38,16164,9041,6683,6136,151411,46551,104860,91,61,95,Low,54.7,Sugarcane,High
+1044,Vizianagaram,Rural South,Paddy,Rabi,27,2.6,Loamy,Medium,1,466,27,23286,16637,24867,11766,69710,37026,32684,69,64,91,Low,49.25,Cotton,High
+1045,Vizianagaram,Urban,Paddy,Kharif,35,11.9,Loamy,Medium,1,789,32,7660,8146,12859,4847,98974,86207,12767,79,91,79,Low,65.8,Maize,Medium
+1046,Vizianagaram,Rural North,Maize,Rabi,26,3.2,Loamy,Medium,1,818,32,24326,9482,18930,3880,98175,34278,63897,74,73,85,Low,55.95,Cotton,High
+1047,Vizianagaram,Rural South,Maize,Rabi,50,10.1,Red,Low,0,672,38,14964,16189,13920,10199,67816,51747,16069,79,93,87,Low,64.1,Sugarcane,Medium
+1048,Vizianagaram,Urban,Maize,Kharif,65,7.1,Loamy,Low,2,1012,25,10740,18417,22005,12674,156276,72247,84029,76,56,45,Low,62.7,Sugarcane,Medium
+1049,Vizianagaram,Rural North,Maize,Rabi,42,13.8,Loamy,High,0,585,29,15807,16488,27730,10117,143202,94451,48751,65,85,62,Low,63.9,Millets,Medium
+1050,Vizianagaram,Urban,Maize,Rabi,54,10.3,Red,High,0,810,38,18541,4776,11146,10494,119614,41542,78072,80,71,60,Low,64.85,Red Gram,Medium
+1051,Vizianagaram,Urban,Groundnut,Rabi,50,9.7,Loamy,High,3,910,27,5945,10841,28258,4594,159613,36764,122849,73,72,75,Low,58.25,Millets,High
+1052,Vizianagaram,Urban,Groundnut,Rabi,40,8.7,Red,Medium,4,965,32,18614,18810,20473,5993,89451,44871,44580,89,62,81,Low,58.55,Sugarcane,High
+1053,Vizianagaram,Rural South,Groundnut,Rabi,22,8.7,Black,Low,2,792,33,24232,19044,9869,9316,173249,39150,134099,77,81,61,Low,67.0,Sugarcane,Medium
+1054,Vizianagaram,Rural North,Groundnut,Kharif,48,5.8,Loamy,High,0,965,34,20498,15492,17651,12873,119682,72176,47506,72,70,76,Low,56.9,Groundnut,High
+1055,Vizianagaram,Rural North,Groundnut,Kharif,31,7.9,Alluvial,Low,3,437,28,7451,18384,13684,7546,173993,43154,130839,88,61,73,Low,60.25,Chilli,Medium
+1056,Vizianagaram,Urban,Cotton,Kharif,62,10.1,Loamy,High,2,736,31,7961,17220,8225,14457,101505,93956,7549,94,57,79,Low,59.15,Maize,High
+1057,Vizianagaram,Rural North,Cotton,Rabi,31,7.2,Red,Medium,1,1110,40,18502,8900,10570,4868,66028,72516,-6488,63,73,62,Low,59.0,Maize,High
+1058,Vizianagaram,Rural North,Cotton,Rabi,38,9.5,Black,High,0,791,38,14425,8176,7420,9237,125230,48758,76472,74,84,80,Low,61.3,Red Gram,Medium
+1059,Vizianagaram,Rural North,Cotton,Rabi,28,14.8,Loamy,High,1,706,36,23740,14762,23835,6847,150480,62780,87700,89,74,52,Low,71.45,Millets,Medium
+1060,Vizianagaram,Urban,Cotton,Rabi,36,1.3,Alluvial,Medium,1,1074,32,9481,6183,25560,12589,61061,36428,24633,91,73,89,Low,60.7,Paddy,Medium
+1061,Vizianagaram,Rural South,Millets,Rabi,33,5.3,Alluvial,Low,1,851,28,22675,14988,22394,10221,155991,47224,108767,65,73,60,Low,60.3,Millets,Medium
+1062,Vizianagaram,Urban,Millets,Kharif,65,12.6,Alluvial,Medium,3,663,35,7959,15929,5456,6332,157853,74396,83457,67,84,44,Low,69.65,Maize,Medium
+1063,Vizianagaram,Urban,Millets,Rabi,23,7.4,Alluvial,High,4,1088,34,24991,10253,26222,3035,136619,79941,56678,83,61,83,Low,55.5,Sugarcane,High
+1064,Vizianagaram,Rural North,Millets,Kharif,28,13.7,Loamy,High,1,709,28,17735,17864,17157,12985,75292,48320,26972,62,57,59,Low,53.95,Chilli,High
+1065,Vizianagaram,Rural North,Millets,Kharif,45,9.2,Loamy,Low,1,1144,38,19571,10736,16884,3627,145841,42978,102863,91,94,66,Low,74.95,Red Gram,Medium
+1066,Vizianagaram,Rural North,Red Gram,Kharif,64,8.6,Red,Medium,1,1060,24,6657,13928,12981,4063,112184,66160,46024,72,62,94,Low,48.7,Cotton,High
+1067,Vizianagaram,Urban,Red Gram,Kharif,39,2.0,Black,High,1,1183,28,22701,11213,10717,3801,136858,58305,78553,74,76,89,Low,55.8,Paddy,High
+1068,Vizianagaram,Rural South,Red Gram,Rabi,55,2.8,Alluvial,Low,0,766,26,20605,17689,16863,10408,62068,52838,9230,76,58,48,Low,62.5,Maize,Medium
+1069,Vizianagaram,Urban,Red Gram,Kharif,52,7.3,Red,High,3,626,37,8537,19065,28343,9267,155321,98347,56974,79,84,81,Low,62.75,Maize,Medium
+1070,Vizianagaram,Rural South,Red Gram,Rabi,46,13.6,Black,High,4,729,40,14663,17867,21565,11919,68609,46540,22069,77,94,80,Low,65.85,Chilli,Medium
+1071,Vizianagaram,Rural North,Chilli,Rabi,48,2.4,Black,Low,0,1118,34,18984,13240,26794,6176,116370,89186,27184,74,81,61,Low,65.95,Red Gram,Medium
+1072,Vizianagaram,Rural South,Chilli,Rabi,30,14.4,Red,Medium,4,1103,25,24217,13801,26954,4002,71957,41188,30769,65,82,46,Low,67.65,Chilli,Medium
+1073,Vizianagaram,Rural South,Chilli,Kharif,31,6.0,Red,Medium,3,1081,31,8546,14472,23227,8022,97700,70953,26747,82,61,76,Low,57.25,Maize,High
+1074,Vizianagaram,Rural North,Chilli,Rabi,43,11.7,Loamy,Low,2,987,24,10944,7694,23557,12769,170776,33441,137335,77,56,51,Low,61.25,Chilli,Medium
+1075,Vizianagaram,Rural North,Chilli,Rabi,32,2.0,Red,High,2,1158,33,15629,5783,6723,4549,72026,99531,-27505,73,79,66,Low,63.4,Groundnut,Medium
+1076,Vizianagaram,Rural North,Sugarcane,Rabi,39,11.6,Red,High,1,450,40,8729,14310,19087,3816,95665,88079,7586,87,86,78,Low,67.15,Millets,Medium
+1077,Vizianagaram,Urban,Sugarcane,Kharif,41,10.5,Alluvial,Medium,1,1007,28,13372,12484,15751,3965,65952,58903,7049,85,93,43,Low,79.4,Paddy,Low
+1078,Vizianagaram,Rural South,Sugarcane,Rabi,26,8.0,Black,Low,3,840,25,19294,3614,20065,3275,109834,99806,10028,74,87,75,Low,63.85,Red Gram,Medium
+1079,Vizianagaram,Urban,Sugarcane,Rabi,45,9.1,Loamy,Medium,0,987,37,8468,10972,19276,11648,97947,45096,52851,85,56,60,Low,61.35,Chilli,Medium
+1080,Vizianagaram,Rural South,Sugarcane,Kharif,55,8.3,Alluvial,Medium,4,805,30,16448,14504,28834,12574,89041,73655,15386,70,59,72,Low,53.55,Groundnut,High
+1081,Visakhapatnam,Rural South,Paddy,Rabi,51,4.3,Black,Medium,4,549,38,23497,13590,25552,7179,82740,50036,32704,64,66,89,Low,48.8,Groundnut,High
+1082,Visakhapatnam,Urban,Paddy,Rabi,51,7.2,Alluvial,Medium,3,880,25,6864,15082,14406,3257,164376,66002,98374,63,77,72,Low,57.4,Maize,High
+1083,Visakhapatnam,Urban,Paddy,Rabi,60,9.6,Loamy,Medium,3,919,40,9943,5027,19762,3695,136064,35376,100688,88,91,81,Low,68.35,Red Gram,Medium
+1084,Visakhapatnam,Rural South,Paddy,Kharif,45,14.8,Black,High,2,486,33,17694,16394,16087,13123,65130,62472,2658,88,83,73,Low,67.95,Paddy,Medium
+1085,Visakhapatnam,Rural North,Paddy,Kharif,43,12.0,Red,Medium,0,1062,28,16462,13165,26497,13443,103213,42387,60826,95,79,58,Low,73.5,Chilli,Medium
+1086,Visakhapatnam,Rural South,Maize,Kharif,63,2.8,Alluvial,Low,3,1125,40,16856,3597,16881,7060,133259,79372,53887,81,63,82,Low,55.8,Groundnut,High
+1087,Visakhapatnam,Urban,Maize,Kharif,64,14.3,Black,Medium,2,749,28,24570,15344,10054,4658,89693,48030,41663,69,59,58,Low,57.4,Groundnut,High
+1088,Visakhapatnam,Rural South,Maize,Kharif,50,12.6,Black,High,4,1189,33,19710,10667,22498,5918,154526,87366,67160,62,81,63,Low,61.15,Millets,Medium
+1089,Visakhapatnam,Rural North,Maize,Rabi,32,14.5,Alluvial,Low,1,880,28,13192,4709,26010,9873,148907,87749,61158,89,73,89,Low,60.0,Red Gram,Medium
+1090,Visakhapatnam,Rural South,Maize,Kharif,49,8.8,Red,High,0,505,31,19782,14455,5873,8797,97363,40993,56370,70,72,68,Low,59.3,Paddy,High
+1091,Visakhapatnam,Urban,Groundnut,Rabi,31,6.6,Loamy,Low,1,782,25,14400,18481,27808,4273,70696,79140,-8444,74,56,60,Low,57.5,Sugarcane,High
+1092,Visakhapatnam,Rural South,Groundnut,Rabi,29,7.3,Red,Low,2,405,31,14868,6992,6564,5906,93544,58266,35278,69,90,86,Low,59.85,Chilli,High
+1093,Visakhapatnam,Rural South,Groundnut,Kharif,31,9.9,Red,Medium,2,1037,37,5051,14561,12882,11349,74530,95513,-20983,94,56,80,Low,58.5,Chilli,High
+1094,Visakhapatnam,Rural South,Groundnut,Kharif,46,3.6,Alluvial,Low,3,1084,25,17677,15232,13311,14244,68870,98951,-30081,94,87,90,Low,66.35,Paddy,Medium
+1095,Visakhapatnam,Rural North,Groundnut,Rabi,63,6.0,Black,Medium,1,469,38,20680,8972,9418,3033,156068,43587,112481,81,63,42,Low,67.8,Sugarcane,Medium
+1096,Visakhapatnam,Rural North,Cotton,Rabi,38,1.5,Black,Low,0,606,30,14375,14697,6566,12743,176102,35492,140610,80,74,72,Low,62.3,Red Gram,Medium
+1097,Visakhapatnam,Rural North,Cotton,Rabi,45,4.8,Loamy,Medium,4,776,32,7707,16910,7586,9055,157426,87637,69789,84,76,51,Low,70.7,Groundnut,Medium
+1098,Visakhapatnam,Rural South,Cotton,Rabi,32,8.6,Red,Low,3,728,35,19651,4387,28816,7776,102981,68750,34231,79,83,78,Low,63.3,Chilli,Medium
+1099,Visakhapatnam,Rural South,Cotton,Rabi,24,4.8,Loamy,Low,1,458,26,12733,15003,16866,8272,107619,97251,10368,70,56,49,Low,59.4,Paddy,High
+1100,Visakhapatnam,Rural South,Cotton,Rabi,47,9.5,Alluvial,Medium,2,1095,32,13179,6717,5849,14053,108760,88188,20572,64,91,48,Low,69.85,Groundnut,Medium
+1101,Visakhapatnam,Rural North,Millets,Rabi,34,8.0,Red,High,0,796,28,7426,17812,10657,13687,94311,64116,30195,88,68,79,Low,60.9,Sugarcane,Medium
+1102,Visakhapatnam,Rural North,Millets,Kharif,62,15.0,Alluvial,Medium,1,1098,35,21670,10347,8976,5292,153000,38511,114489,95,89,58,Low,77.0,Groundnut,Low
+1103,Visakhapatnam,Rural South,Millets,Kharif,26,4.3,Alluvial,Low,2,905,36,20684,16460,18416,11419,132616,78353,54263,89,90,48,Low,78.25,Maize,Low
+1104,Visakhapatnam,Rural South,Millets,Kharif,30,2.8,Red,High,3,724,40,6815,7068,21977,4507,118979,91057,27922,93,77,48,Low,75.1,Millets,Low
+1105,Visakhapatnam,Urban,Millets,Rabi,30,3.3,Black,High,2,730,26,21468,8525,24392,11513,105353,98012,7341,78,60,56,Low,61.5,Groundnut,Medium
+1106,Visakhapatnam,Rural South,Red Gram,Rabi,63,3.4,Alluvial,High,1,1039,37,5992,19319,25550,10938,170432,35399,135033,61,60,42,Low,59.75,Millets,High
+1107,Visakhapatnam,Rural South,Red Gram,Kharif,32,10.0,Black,Medium,3,709,37,20867,18218,11685,7573,165472,83227,82245,79,84,44,Low,73.85,Groundnut,Medium
+1108,Visakhapatnam,Urban,Red Gram,Rabi,37,5.4,Alluvial,Medium,3,1135,27,13764,17732,13123,4308,112260,47139,65121,83,87,75,Low,67.0,Maize,Medium
+1109,Visakhapatnam,Rural North,Red Gram,Kharif,32,1.7,Loamy,High,3,793,40,20296,19343,15110,10148,92541,50932,41609,80,91,86,Low,64.05,Paddy,Medium
+1110,Visakhapatnam,Rural North,Red Gram,Rabi,60,2.3,Loamy,High,3,802,33,22586,3267,8522,9060,91552,58199,33353,82,58,43,Low,66.1,Groundnut,Medium
+1111,Visakhapatnam,Rural South,Chilli,Kharif,45,13.4,Loamy,Medium,4,1144,33,7409,15659,21523,9378,107964,35930,72034,85,58,76,Low,57.25,Millets,High
+1112,Visakhapatnam,Rural North,Chilli,Rabi,31,12.6,Red,High,1,1038,40,18152,19386,6319,2742,76864,42672,34192,85,78,90,Low,60.05,Paddy,Medium
+1113,Visakhapatnam,Rural North,Chilli,Kharif,47,2.9,Loamy,Medium,4,741,33,24455,14022,21623,10351,79521,97568,-18047,68,75,79,Low,56.35,Sugarcane,High
+1114,Visakhapatnam,Rural North,Chilli,Kharif,60,10.9,Red,Medium,3,706,32,23955,10456,28638,2841,108281,73416,34865,67,81,77,Low,58.7,Sugarcane,High
+1115,Visakhapatnam,Urban,Chilli,Kharif,23,3.4,Loamy,High,3,1044,34,18722,7962,18531,13313,79369,61745,17624,62,91,84,Low,58.35,Cotton,High
+1116,Visakhapatnam,Rural South,Sugarcane,Rabi,64,6.7,Loamy,High,3,1193,40,17347,13281,10674,9531,174401,38163,136238,68,88,53,Low,68.7,Red Gram,Medium
+1117,Visakhapatnam,Rural South,Sugarcane,Rabi,36,8.6,Alluvial,High,2,1092,33,11792,19023,15388,9861,139963,93462,46501,72,70,57,Low,62.6,Red Gram,Medium
+1118,Visakhapatnam,Urban,Sugarcane,Rabi,24,8.8,Alluvial,Medium,2,1138,26,16349,17495,26494,6201,75974,79767,-3793,85,77,89,Low,60.0,Sugarcane,Medium
+1119,Visakhapatnam,Rural South,Sugarcane,Kharif,62,4.0,Alluvial,Medium,1,951,25,8283,16543,15823,13753,77992,44316,33676,75,70,43,Low,67.85,Sugarcane,Medium
+1120,Visakhapatnam,Rural South,Sugarcane,Kharif,40,2.4,Red,Low,2,1189,33,6938,5931,26374,11406,132135,50701,81434,86,85,70,Low,68.85,Cotton,Medium
+1121,East Godavari,Rural North,Paddy,Kharif,40,8.5,Black,Low,0,1140,24,14777,6516,15978,6662,114773,53040,61733,62,80,90,Low,52.7,Sugarcane,High
+1122,East Godavari,Urban,Paddy,Kharif,43,14.8,Loamy,High,1,956,38,13430,9101,5461,14068,176557,47589,128968,92,84,57,Low,74.5,Red Gram,Medium
+1123,East Godavari,Urban,Paddy,Rabi,64,12.1,Black,High,0,981,29,9607,18645,15603,6064,83002,83148,-146,87,87,60,Low,72.9,Paddy,Medium
+1124,East Godavari,Rural North,Paddy,Kharif,25,4.7,Alluvial,Medium,0,641,38,15053,8233,18284,13240,103204,69576,33628,60,71,81,Low,51.55,Millets,High
+1125,East Godavari,Urban,Paddy,Rabi,60,10.7,Alluvial,Medium,2,1054,37,22997,18428,29816,10806,140560,58947,81613,74,63,70,Low,56.95,Cotton,High
+1126,East Godavari,Rural South,Maize,Kharif,25,11.7,Red,High,4,1096,40,11624,7910,10391,7375,128879,88556,40323,93,78,44,Low,76.65,Sugarcane,Low
+1127,East Godavari,Urban,Maize,Rabi,51,2.6,Loamy,High,4,610,25,23310,18151,27045,7049,71919,96895,-24976,88,58,69,Low,60.4,Paddy,Medium
+1128,East Godavari,Rural South,Maize,Kharif,56,6.5,Black,High,0,403,26,20468,4039,14407,8698,135800,39572,96228,62,82,62,Low,61.8,Groundnut,Medium
+1129,East Godavari,Urban,Maize,Kharif,63,11.8,Loamy,High,2,1184,27,10848,15879,22329,4086,109081,80132,28949,88,79,64,Low,69.25,Cotton,Medium
+1130,East Godavari,Urban,Maize,Kharif,51,12.7,Alluvial,Low,2,1174,28,14032,9176,28757,14541,120686,85591,35095,94,79,92,Low,62.95,Maize,Medium
+1131,East Godavari,Urban,Groundnut,Rabi,60,1.5,Red,Medium,0,1076,31,6449,16181,19383,5839,91544,57011,34533,64,61,78,Low,50.35,Cotton,High
+1132,East Godavari,Rural South,Groundnut,Rabi,37,11.6,Black,Low,2,1194,28,22080,10243,18551,6923,126046,67914,58132,74,91,60,Low,69.75,Millets,Medium
+1133,East Godavari,Rural North,Groundnut,Rabi,55,1.9,Black,High,2,1005,37,18377,7889,14826,8167,142050,85994,56056,95,86,43,Low,80.45,Groundnut,Low
+1134,East Godavari,Rural North,Groundnut,Rabi,57,11.6,Black,Low,4,884,28,17727,10957,13355,5331,99418,48920,50498,89,58,75,Low,58.95,Red Gram,High
+1135,East Godavari,Rural South,Groundnut,Kharif,26,10.1,Red,Medium,1,860,30,20708,9844,15910,6967,130206,54966,75240,63,72,64,Low,58.05,Paddy,High
+1136,East Godavari,Urban,Cotton,Rabi,37,4.0,Red,High,4,594,34,14275,15473,20278,10743,157894,92773,65121,75,93,85,Low,63.3,Red Gram,Medium
+1137,East Godavari,Rural North,Cotton,Rabi,48,5.3,Loamy,High,0,768,31,9781,3531,13545,11065,121080,42924,78156,90,75,53,Low,71.85,Chilli,Medium
+1138,East Godavari,Rural South,Cotton,Rabi,38,5.1,Black,Medium,3,600,39,20100,8512,29011,7770,109786,62208,47578,91,90,81,Low,69.05,Groundnut,Medium
+1139,East Godavari,Urban,Cotton,Kharif,22,3.0,Black,Medium,3,959,28,12583,5227,28172,4474,176570,37698,138872,93,57,93,Low,54.6,Paddy,High
+1140,East Godavari,Rural South,Cotton,Rabi,22,4.1,Red,Medium,0,866,40,14002,12394,5561,10228,140980,93334,47646,91,56,40,Low,69.45,Chilli,Medium
+1141,East Godavari,Rural South,Millets,Rabi,44,12.3,Red,Low,2,583,36,7589,15224,18304,9520,128732,49516,79216,75,67,79,Low,56.0,Cotton,High
+1142,East Godavari,Rural North,Millets,Rabi,25,14.9,Red,Medium,0,631,29,7709,19379,19218,12566,145686,34152,111534,65,80,64,Low,61.55,Red Gram,Medium
+1143,East Godavari,Urban,Millets,Rabi,56,8.9,Red,High,4,497,25,10877,13305,5513,5394,90115,57710,32405,90,72,42,Low,74.1,Groundnut,Medium
+1144,East Godavari,Rural North,Millets,Rabi,46,11.5,Red,Medium,1,1129,26,21409,14333,6759,3600,99226,51292,47934,75,91,93,Low,60.2,Chilli,Medium
+1145,East Godavari,Rural North,Millets,Rabi,36,4.3,Loamy,Medium,2,477,36,19150,9086,27272,11598,161391,72778,88613,61,95,57,Low,67.5,Chilli,Medium
+1146,East Godavari,Rural North,Red Gram,Kharif,46,2.2,Black,Medium,2,1033,35,8491,5998,5170,7050,153468,39634,113834,65,72,49,Low,63.25,Sugarcane,Medium
+1147,East Godavari,Rural South,Red Gram,Rabi,28,6.0,Black,Low,0,676,26,16597,6049,24560,11798,71442,54561,16881,87,83,75,Low,67.0,Red Gram,Medium
+1148,East Godavari,Rural South,Red Gram,Kharif,65,13.1,Loamy,Medium,3,412,29,9549,11811,14867,6397,110829,41101,69728,95,70,76,Low,64.95,Sugarcane,Medium
+1149,East Godavari,Rural North,Red Gram,Kharif,62,3.0,Alluvial,Medium,3,571,30,20003,6505,9439,6991,115194,69289,45905,90,59,63,Low,63.25,Paddy,Medium
+1150,East Godavari,Rural South,Red Gram,Kharif,41,14.3,Loamy,High,2,740,30,20696,13295,10820,8524,165391,73193,92198,88,76,67,Low,67.3,Red Gram,Medium
+1151,East Godavari,Rural North,Chilli,Rabi,29,5.1,Loamy,High,4,1111,30,24406,8895,27338,14576,135481,61775,73706,80,79,57,Low,68.55,Paddy,Medium
+1152,East Godavari,Rural North,Chilli,Kharif,62,14.3,Black,High,2,872,31,13279,8050,28436,8932,117469,68185,49284,64,81,83,Low,55.85,Chilli,High
+1153,East Godavari,Rural North,Chilli,Kharif,28,2.0,Loamy,Medium,1,1012,35,10450,4451,23455,12568,130040,96402,33638,86,89,42,Low,78.65,Chilli,Low
+1154,East Godavari,Rural South,Chilli,Kharif,50,14.5,Red,Medium,2,739,36,20173,19399,9939,7651,61382,42924,18458,76,69,72,Low,59.15,Paddy,High
+1155,East Godavari,Rural North,Chilli,Kharif,55,7.8,Red,Medium,3,702,35,20602,6198,19357,13829,75213,48569,26644,82,74,61,Low,66.3,Sugarcane,Medium
+1156,East Godavari,Urban,Sugarcane,Kharif,57,5.5,Red,Low,1,707,34,23345,16971,20140,5798,62960,74967,-12007,66,65,87,Low,49.75,Chilli,High
+1157,East Godavari,Rural North,Sugarcane,Rabi,22,9.8,Loamy,High,1,590,30,14120,5050,23918,3667,111849,33826,78023,72,83,77,Low,61.15,Groundnut,Medium
+1158,East Godavari,Rural South,Sugarcane,Rabi,61,6.1,Red,Medium,3,601,27,16400,14533,20003,12114,94387,94157,230,93,95,60,Low,77.8,Groundnut,Low
+1159,East Godavari,Rural North,Sugarcane,Kharif,33,12.4,Red,Medium,2,1122,28,21738,15729,18704,11771,148094,47556,100538,80,62,55,Low,63.2,Groundnut,Medium
+1160,East Godavari,Rural North,Sugarcane,Kharif,33,9.0,Loamy,Low,2,833,38,6756,14764,5314,9939,143296,52706,90590,95,65,71,Low,64.7,Groundnut,Medium
+1161,West Godavari,Urban,Paddy,Kharif,58,3.7,Loamy,High,0,793,31,14571,4071,14006,5683,113626,94451,19175,86,83,71,Low,67.85,Millets,Medium
+1162,West Godavari,Rural North,Paddy,Rabi,56,3.4,Loamy,High,0,868,38,22902,10161,18931,3677,132053,96952,35101,67,91,47,Low,71.2,Cotton,Medium
+1163,West Godavari,Urban,Paddy,Kharif,59,5.2,Alluvial,Medium,2,433,37,10438,7562,11770,5390,105688,41401,64287,88,62,89,Low,55.8,Paddy,High
+1164,West Godavari,Rural South,Paddy,Kharif,30,9.0,Black,Medium,3,945,25,14087,7157,27984,4174,102421,68356,34065,78,91,57,Low,72.05,Cotton,Medium
+1165,West Godavari,Rural North,Paddy,Rabi,26,3.0,Loamy,Low,0,729,36,21895,12116,27764,8046,124154,48634,75520,77,95,66,Low,70.4,Sugarcane,Medium
+1166,West Godavari,Rural South,Maize,Rabi,26,14.3,Red,High,4,735,36,12137,17078,11941,10105,173889,42208,131681,89,95,82,Low,69.8,Millets,Medium
+1167,West Godavari,Urban,Maize,Rabi,23,5.5,Black,Medium,0,690,29,19460,17959,5022,9009,134205,93614,40591,81,58,42,Low,66.05,Cotton,Medium
+1168,West Godavari,Urban,Maize,Rabi,64,14.9,Alluvial,High,1,535,25,17987,13010,28789,13459,80837,65916,14921,65,78,56,Low,63.25,Cotton,Medium
+1169,West Godavari,Rural South,Maize,Kharif,55,7.0,Red,High,3,493,24,5264,14258,8951,8919,60142,57973,2169,90,59,48,Low,67.75,Groundnut,Medium
+1170,West Godavari,Rural North,Maize,Kharif,46,7.7,Red,Medium,1,634,28,7241,3277,24998,12649,155782,43425,112357,66,75,63,Low,60.45,Groundnut,Medium
+1171,West Godavari,Urban,Groundnut,Kharif,59,7.2,Black,Low,3,1139,35,19070,13305,9581,6059,113963,87984,25979,73,60,46,Low,62.75,Millets,Medium
+1172,West Godavari,Rural South,Groundnut,Kharif,47,10.0,Alluvial,High,2,654,25,12842,19216,17644,3847,162101,33515,128586,79,68,73,Low,59.55,Cotton,High
+1173,West Godavari,Rural South,Groundnut,Rabi,45,8.0,Red,Low,4,1008,29,20434,5391,5546,11623,107329,71480,35849,68,79,95,Low,52.95,Maize,High
+1174,West Godavari,Rural South,Groundnut,Rabi,49,1.2,Red,Low,3,620,26,22582,8003,14092,3369,163453,82163,81290,92,73,80,Low,63.75,Millets,Medium
+1175,West Godavari,Urban,Groundnut,Kharif,37,2.1,Alluvial,Low,0,608,37,8800,17856,25063,11975,111213,38665,72548,79,82,86,Low,60.55,Paddy,Medium
+1176,West Godavari,Rural North,Cotton,Rabi,55,5.3,Black,High,4,1159,32,10471,15185,9159,14284,75655,31660,43995,68,55,50,Low,58.05,Millets,High
+1177,West Godavari,Rural North,Cotton,Kharif,53,11.3,Alluvial,Low,3,520,40,16800,4816,21371,11287,165789,86272,79517,77,88,44,Low,74.55,Groundnut,Medium
+1178,West Godavari,Urban,Cotton,Kharif,24,6.1,Red,Low,3,661,35,17549,7917,10864,2579,89937,96692,-6755,60,57,94,Low,42.75,Chilli,High
+1179,West Godavari,Rural South,Cotton,Kharif,33,4.1,Alluvial,Medium,1,654,40,6504,16137,7258,9620,95554,40208,55346,83,62,72,Low,59.15,Millets,High
+1180,West Godavari,Rural North,Cotton,Rabi,61,11.8,Red,Medium,1,718,38,17067,19166,11403,14000,132494,89866,42628,60,78,52,Low,62.7,Cotton,Medium
+1181,West Godavari,Rural South,Millets,Rabi,41,3.1,Black,Low,0,819,30,22360,10804,18756,10061,130981,75406,55575,60,76,40,Low,65.6,Paddy,Medium
+1182,West Godavari,Rural South,Millets,Rabi,51,14.6,Alluvial,High,0,545,27,21561,7374,25880,8461,72193,35754,36439,74,88,66,Low,66.9,Maize,Medium
+1183,West Godavari,Rural North,Millets,Rabi,42,9.3,Black,Medium,3,463,32,12654,5447,11642,4230,91034,68230,22804,76,75,91,Low,55.55,Maize,High
+1184,West Godavari,Urban,Millets,Rabi,41,3.2,Loamy,Medium,3,568,32,8929,5962,10164,13240,101160,83282,17878,67,89,62,Low,66.0,Millets,Medium
+1185,West Godavari,Urban,Millets,Rabi,47,12.6,Red,High,4,1113,25,14792,11525,10697,2509,88183,72964,15219,69,60,85,Low,49.65,Chilli,High
+1186,West Godavari,Urban,Red Gram,Kharif,36,13.0,Black,High,1,969,30,18126,15197,27488,12326,72415,90560,-18145,66,63,47,Low,61.05,Maize,Medium
+1187,West Godavari,Rural North,Red Gram,Kharif,24,9.2,Red,Low,3,665,25,10504,17193,28738,8471,68450,55919,12531,88,63,45,Low,69.35,Sugarcane,Medium
+1188,West Godavari,Rural North,Red Gram,Kharif,24,1.4,Black,Medium,4,1099,31,14670,19347,18500,11022,106392,58143,48249,71,72,57,Low,62.95,Sugarcane,Medium
+1189,West Godavari,Rural South,Red Gram,Kharif,46,1.9,Black,Medium,2,686,39,22842,18881,16273,11267,114949,56143,58806,93,70,80,Low,63.05,Red Gram,Medium
+1190,West Godavari,Rural North,Red Gram,Rabi,59,6.4,Alluvial,Low,1,584,29,8281,11121,26524,5951,138265,58707,79558,61,72,43,Low,63.65,Millets,Medium
+1191,West Godavari,Urban,Chilli,Rabi,44,8.5,Black,Low,4,1154,24,16523,7656,23451,5084,135457,80911,54546,82,66,51,Low,66.5,Sugarcane,Medium
+1192,West Godavari,Urban,Chilli,Rabi,22,8.6,Red,Medium,2,579,30,9275,14165,28492,4907,71830,37362,34468,74,93,54,Low,72.25,Red Gram,Medium
+1193,West Godavari,Rural North,Chilli,Rabi,59,1.8,Black,High,0,551,34,14888,13571,9471,4580,161497,44538,116959,93,78,44,Low,76.65,Chilli,Low
+1194,West Godavari,Urban,Chilli,Rabi,41,12.1,Alluvial,High,2,898,28,10823,3058,28003,11385,82833,76769,6064,74,92,92,Low,60.5,Chilli,Medium
+1195,West Godavari,Urban,Chilli,Rabi,31,12.9,Red,High,2,1189,26,12798,14364,15469,4750,83865,71709,12156,74,95,76,Low,66.35,Maize,Medium
+1196,West Godavari,Rural South,Sugarcane,Kharif,44,12.5,Alluvial,High,2,1086,27,5041,4577,17646,9179,118540,31493,87047,76,68,55,Low,63.9,Chilli,Medium
+1197,West Godavari,Rural South,Sugarcane,Kharif,32,14.6,Loamy,Medium,3,823,26,6094,12663,5657,7221,106036,79197,26839,66,85,90,Low,55.85,Millets,High
+1198,West Godavari,Urban,Sugarcane,Rabi,60,14.3,Black,Medium,4,475,39,6015,17133,26418,4703,176382,79212,97170,70,59,75,Low,52.65,Chilli,High
+1199,West Godavari,Rural South,Sugarcane,Rabi,41,3.2,Black,Medium,1,503,27,6626,15874,23735,11005,84901,83645,1256,95,89,56,Low,77.6,Sugarcane,Low
+1200,West Godavari,Urban,Sugarcane,Kharif,32,3.2,Loamy,Low,2,769,26,20517,6784,15104,14859,71485,68607,2878,90,67,46,Low,71.15,Chilli,Medium
+1201,Krishna,Rural North,Paddy,Kharif,50,7.6,Red,Medium,0,1076,32,19409,18239,13631,5706,144130,80793,63337,71,78,64,Low,62.95,Millets,Medium
+1202,Krishna,Rural South,Paddy,Kharif,57,8.9,Red,High,0,554,36,22123,16717,22547,13256,71233,75061,-3828,94,81,88,Low,64.85,Sugarcane,Medium
+1203,Krishna,Rural South,Paddy,Kharif,29,9.0,Alluvial,Medium,3,641,29,10477,9943,11315,4067,70348,81747,-11399,62,87,76,Low,59.35,Paddy,High
+1204,Krishna,Urban,Paddy,Kharif,46,6.9,Black,Medium,4,1099,36,23089,13686,14050,10514,167815,49382,118433,76,75,86,Low,57.05,Sugarcane,High
+1205,Krishna,Rural South,Paddy,Kharif,28,13.8,Loamy,High,4,412,27,14374,14267,18464,6327,74748,84321,-9573,69,64,76,Low,53.75,Chilli,High
+1206,Krishna,Rural South,Maize,Rabi,24,10.2,Loamy,High,3,985,34,12784,4615,29436,9785,64910,52570,12340,77,80,49,Low,70.25,Millets,Medium
+1207,Krishna,Urban,Maize,Kharif,41,13.6,Alluvial,Medium,3,420,34,13828,16656,24823,12576,100756,66745,34011,91,61,95,Low,54.7,Maize,High
+1208,Krishna,Urban,Maize,Kharif,41,3.6,Loamy,Medium,4,616,36,9444,3948,10693,5158,159548,97698,61850,83,58,72,Low,57.75,Cotton,High
+1209,Krishna,Rural North,Maize,Rabi,62,12.7,Loamy,Low,0,655,24,12927,15204,21016,11732,66626,77235,-10609,72,72,63,Low,61.5,Sugarcane,Medium
+1210,Krishna,Urban,Maize,Rabi,25,3.5,Alluvial,High,1,885,30,12253,10376,27206,5387,105121,51432,53689,76,60,58,Low,60.2,Millets,Medium
+1211,Krishna,Urban,Groundnut,Kharif,38,10.1,Red,Low,4,925,33,14023,16887,17336,7713,122140,47342,74798,71,93,91,Low,60.1,Sugarcane,Medium
+1212,Krishna,Rural North,Groundnut,Rabi,41,4.5,Loamy,Medium,0,877,39,7091,14019,14059,12495,136609,43410,93199,60,87,82,Low,56.85,Red Gram,High
+1213,Krishna,Rural South,Groundnut,Rabi,64,13.1,Alluvial,High,2,667,28,5834,19297,14686,6250,84688,49651,35037,93,70,43,Low,74.15,Chilli,Medium
+1214,Krishna,Rural North,Groundnut,Rabi,54,6.7,Black,Low,2,1154,29,23292,8935,14626,3599,104979,59145,45834,94,95,90,Low,69.15,Sugarcane,Medium
+1215,Krishna,Urban,Groundnut,Rabi,48,2.8,Black,High,2,664,35,13538,12635,20196,3929,149091,73992,75099,65,69,62,Low,58.3,Sugarcane,High
+1216,Krishna,Rural South,Cotton,Rabi,55,1.8,Red,High,2,1049,37,6771,7940,9501,5281,121894,55499,66395,92,62,95,Low,55.4,Red Gram,High
+1217,Krishna,Rural South,Cotton,Kharif,42,6.7,Black,Medium,0,983,24,19812,11962,11861,14471,101469,53639,47830,65,86,61,Low,64.55,Groundnut,Medium
+1218,Krishna,Rural North,Cotton,Rabi,22,9.1,Red,Medium,0,562,30,17225,3461,15558,14400,76961,86847,-9886,87,80,67,Low,68.35,Cotton,Medium
+1219,Krishna,Rural North,Cotton,Rabi,32,1.3,Black,High,0,404,25,14771,12529,19939,13924,89657,75134,14523,79,63,46,Low,65.9,Red Gram,Medium
+1220,Krishna,Rural North,Cotton,Kharif,36,7.1,Alluvial,Low,1,1103,28,11920,3718,24323,10267,178146,94248,83898,82,67,50,Low,67.15,Groundnut,Medium
+1221,Krishna,Rural South,Millets,Kharif,64,2.7,Red,High,0,1128,24,6580,6794,18656,9279,109177,63526,45651,94,94,43,Low,82.9,Chilli,Low
+1222,Krishna,Urban,Millets,Rabi,61,2.7,Black,Medium,4,658,28,18724,6437,21763,13776,86934,31219,55715,79,81,82,Low,61.4,Maize,Medium
+1223,Krishna,Rural North,Millets,Rabi,40,5.0,Black,Medium,1,508,25,22961,19264,11805,13275,139823,56181,83642,76,88,52,Low,71.8,Sugarcane,Medium
+1224,Krishna,Rural South,Millets,Kharif,28,5.6,Red,Low,2,402,31,19966,12700,13654,9606,178866,44474,134392,91,64,45,Low,70.75,Paddy,Medium
+1225,Krishna,Urban,Millets,Kharif,30,2.4,Alluvial,Low,1,578,34,16715,17343,25375,6395,107214,70987,36227,87,62,46,Low,68.35,Maize,Medium
+1226,Krishna,Rural North,Red Gram,Rabi,48,6.2,Red,Low,1,750,27,9342,4921,10223,3699,112530,82461,30069,89,72,93,Low,58.45,Chilli,High
+1227,Krishna,Rural South,Red Gram,Kharif,52,13.8,Loamy,High,3,894,27,18476,17440,6506,3037,83758,79774,3984,82,94,41,Low,79.3,Millets,Low
+1228,Krishna,Rural South,Red Gram,Kharif,49,10.2,Black,High,1,412,39,16329,15611,9871,11147,147797,74341,73456,93,88,84,Low,68.15,Paddy,Medium
+1229,Krishna,Rural North,Red Gram,Rabi,37,1.2,Loamy,High,2,560,32,6649,19611,12297,11019,171656,94990,76666,70,59,88,Low,48.75,Chilli,High
+1230,Krishna,Rural North,Red Gram,Kharif,53,6.6,Loamy,Low,0,640,27,18219,16511,6174,11128,118220,88733,29487,65,86,68,Low,62.45,Paddy,Medium
+1231,Krishna,Rural South,Chilli,Rabi,43,12.6,Alluvial,High,2,1018,25,12304,17891,15878,11177,176668,96628,80040,95,68,81,Low,62.75,Sugarcane,Medium
+1232,Krishna,Rural North,Chilli,Rabi,57,11.0,Loamy,High,4,772,35,8483,4500,10379,10067,74945,42771,32174,74,55,61,Low,56.85,Groundnut,High
+1233,Krishna,Rural North,Chilli,Kharif,51,12.5,Loamy,High,1,1160,34,8531,16581,6523,12375,74019,63330,10689,72,67,47,Low,64.55,Maize,Medium
+1234,Krishna,Rural North,Chilli,Rabi,54,11.8,Black,Medium,1,861,29,9206,6393,17694,12772,125382,30568,94814,93,58,75,Low,60.35,Red Gram,Medium
+1235,Krishna,Urban,Chilli,Kharif,48,8.1,Black,Medium,4,793,40,14794,13286,28326,14072,95860,82149,13711,81,73,68,Low,63.5,Cotton,Medium
+1236,Krishna,Rural South,Sugarcane,Rabi,29,3.8,Alluvial,High,2,1039,39,24097,16679,27093,14253,149995,75258,74737,68,66,72,Low,55.3,Millets,High
+1237,Krishna,Urban,Sugarcane,Kharif,39,13.3,Red,Low,1,832,33,13210,7798,7032,13314,63312,79921,-16609,69,58,82,Low,49.85,Millets,High
+1238,Krishna,Rural South,Sugarcane,Kharif,63,3.9,Alluvial,Low,4,954,36,12785,19741,27810,6712,166696,89322,77374,66,94,95,Low,57.5,Paddy,High
+1239,Krishna,Rural South,Sugarcane,Rabi,36,14.0,Alluvial,Medium,2,796,30,11340,12639,19706,4906,132368,37051,95317,60,71,52,Low,60.25,Maize,Medium
+1240,Krishna,Rural North,Sugarcane,Kharif,32,3.6,Red,High,4,577,32,5184,13831,20280,13627,109440,35326,74114,87,72,75,Low,63.15,Groundnut,Medium
+1241,Guntur,Rural North,Paddy,Kharif,42,1.6,Red,High,4,730,31,11025,5234,21552,4611,161405,69472,91933,91,91,75,Low,71.2,Chilli,Medium
+1242,Guntur,Rural North,Paddy,Kharif,61,8.6,Alluvial,Low,4,813,39,23393,3288,8759,12959,88992,57964,31028,81,76,63,Low,66.05,Red Gram,Medium
+1243,Guntur,Rural North,Paddy,Rabi,23,7.2,Black,High,4,1057,35,21852,19670,19600,9975,65226,72065,-6839,84,62,64,Low,61.9,Paddy,Medium
+1244,Guntur,Rural South,Paddy,Kharif,62,5.2,Alluvial,Low,0,1067,30,11985,16900,8405,5368,127357,40793,86564,66,65,89,Low,49.15,Chilli,High
+1245,Guntur,Urban,Paddy,Kharif,33,10.1,Black,High,2,473,26,23840,10459,13475,8678,63113,90191,-27078,81,57,45,Low,64.8,Chilli,Medium
+1246,Guntur,Rural South,Maize,Kharif,59,7.3,Alluvial,Medium,0,814,26,16721,19476,8477,6748,62213,81052,-18839,67,89,40,Low,72.6,Millets,Medium
+1247,Guntur,Urban,Maize,Kharif,47,9.5,Loamy,Medium,4,688,33,9721,12766,27193,13949,111788,34039,77749,90,65,74,Low,62.05,Red Gram,Medium
+1248,Guntur,Rural North,Maize,Kharif,41,14.4,Black,High,1,411,35,11938,16521,26165,10397,76152,35475,40677,60,91,78,Low,59.45,Groundnut,High
+1249,Guntur,Urban,Maize,Rabi,63,3.3,Alluvial,High,4,626,26,14524,5207,13214,3608,85470,45023,40447,71,91,94,Low,58.5,Cotton,High
+1250,Guntur,Urban,Maize,Kharif,42,11.2,Alluvial,Medium,3,898,38,15759,13016,27723,11571,76805,60740,16065,66,73,79,Low,54.95,Groundnut,High
+1251,Guntur,Urban,Groundnut,Rabi,39,8.9,Loamy,Medium,2,773,28,15864,18727,20166,9296,82103,30633,51470,80,70,90,Low,55.5,Red Gram,High
+1252,Guntur,Urban,Groundnut,Rabi,62,11.8,Red,High,0,898,26,5610,19619,25697,2511,83038,40744,42294,77,63,74,Low,56.8,Chilli,High
+1253,Guntur,Urban,Groundnut,Rabi,30,11.8,Alluvial,Low,3,617,40,21725,5967,18001,7961,131233,91879,39354,69,78,65,Low,61.95,Paddy,Medium
+1254,Guntur,Urban,Groundnut,Kharif,52,10.3,Black,High,2,1028,25,12170,18979,12593,3029,159248,97388,61860,68,83,50,Low,67.85,Millets,Medium
+1255,Guntur,Urban,Groundnut,Kharif,63,6.2,Black,High,2,443,27,22084,11961,29310,6314,127880,77349,50531,84,85,69,Low,68.45,Groundnut,Medium
+1256,Guntur,Rural North,Cotton,Rabi,44,6.3,Red,Medium,3,787,39,24798,3216,21444,4276,127720,62975,64745,84,69,73,Low,61.65,Sugarcane,Medium
+1257,Guntur,Rural South,Cotton,Kharif,64,3.3,Alluvial,High,1,478,37,15820,6713,20778,13062,87723,49692,38031,71,65,63,Low,58.7,Sugarcane,High
+1258,Guntur,Rural South,Cotton,Kharif,30,7.7,Loamy,Low,4,1004,25,23752,7812,6832,4725,62942,61938,1004,62,63,76,Low,50.95,Millets,High
+1259,Guntur,Rural South,Cotton,Rabi,52,13.9,Red,Medium,1,929,31,18460,7676,24092,14574,175147,67152,107995,65,68,68,Low,56.15,Groundnut,High
+1260,Guntur,Urban,Cotton,Kharif,46,9.7,Black,Medium,3,923,28,8557,3542,11630,10564,154920,74914,80006,89,93,77,Low,70.6,Chilli,Medium
+1261,Guntur,Urban,Millets,Kharif,52,12.6,Black,Low,1,1020,24,19139,16784,17136,2711,122373,35116,87257,94,87,88,Low,66.95,Chilli,Medium
+1262,Guntur,Rural North,Millets,Kharif,27,4.2,Alluvial,Medium,2,893,37,13447,9193,5179,13618,137207,42807,94400,87,63,56,Low,65.7,Paddy,Medium
+1263,Guntur,Urban,Millets,Kharif,49,9.1,Red,High,4,520,32,13562,16879,23503,7990,109155,56924,52231,80,81,63,Low,67.45,Millets,Medium
+1264,Guntur,Rural South,Millets,Rabi,38,14.9,Loamy,Low,2,806,35,18045,7524,26603,3951,132365,93238,39127,71,78,75,Low,59.65,Cotton,High
+1265,Guntur,Rural South,Millets,Kharif,32,7.3,Red,Low,3,1116,24,7984,7762,20455,11834,88109,96629,-8520,85,76,91,Low,59.05,Chilli,High
+1266,Guntur,Rural South,Red Gram,Rabi,60,2.2,Alluvial,Low,0,669,29,21199,17384,5350,5304,70490,34948,35542,84,80,79,Low,63.7,Millets,Medium
+1267,Guntur,Rural South,Red Gram,Kharif,32,3.7,Black,High,0,1013,32,18088,14571,26943,8474,140634,52214,88420,62,78,55,Low,62.5,Chilli,Medium
+1268,Guntur,Rural North,Red Gram,Rabi,36,9.2,Red,Low,4,930,30,19901,16236,23838,2076,71818,67289,4529,95,92,62,Low,76.85,Millets,Low
+1269,Guntur,Rural South,Red Gram,Rabi,56,3.5,Red,Low,4,918,32,19508,15356,23453,9923,125951,68568,57383,81,62,91,Low,52.75,Cotton,High
+1270,Guntur,Urban,Red Gram,Rabi,62,11.6,Loamy,Medium,1,1194,31,15345,16514,16570,10462,177509,33584,143925,90,62,56,Low,66.4,Paddy,Medium
+1271,Guntur,Urban,Chilli,Rabi,42,10.8,Alluvial,Low,2,669,30,23799,11817,10989,14225,72190,82288,-10098,81,59,75,Low,56.5,Cotton,High
+1272,Guntur,Urban,Chilli,Rabi,31,8.0,Black,Low,0,604,27,7571,19143,25113,2108,174392,64787,109605,73,69,52,Low,64.1,Paddy,Medium
+1273,Guntur,Rural South,Chilli,Rabi,47,12.9,Alluvial,High,1,780,28,6774,16866,20673,10859,124532,66009,58523,91,66,88,Low,58.55,Paddy,High
+1274,Guntur,Rural South,Chilli,Kharif,22,8.0,Black,High,1,803,36,24038,6301,15663,7924,119925,45776,74149,93,84,60,Low,73.95,Millets,Medium
+1275,Guntur,Rural North,Chilli,Kharif,48,3.6,Alluvial,Low,2,669,35,18126,12162,19769,4947,121780,74970,46810,83,66,71,Low,60.85,Groundnut,Medium
+1276,Guntur,Rural North,Sugarcane,Kharif,31,14.7,Red,Low,1,1102,39,5319,8787,18812,10185,154478,65382,89096,75,90,67,Low,67.65,Groundnut,Medium
+1277,Guntur,Rural South,Sugarcane,Kharif,47,14.9,Alluvial,High,0,1045,29,6967,10060,13332,9807,162935,93782,69153,79,71,75,Low,60.0,Maize,Medium
+1278,Guntur,Urban,Sugarcane,Rabi,65,7.3,Alluvial,Medium,4,742,30,23902,8719,14326,7818,107226,63779,43447,82,56,66,Low,58.5,Red Gram,High
+1279,Guntur,Rural North,Sugarcane,Kharif,32,10.4,Loamy,High,2,899,37,23731,16263,7337,3296,176605,40277,136328,84,94,58,Low,74.9,Groundnut,Medium
+1280,Guntur,Rural North,Sugarcane,Rabi,48,5.8,Alluvial,Medium,1,721,29,5756,7097,28847,5844,153117,65058,88059,85,72,68,Low,64.55,Millets,Medium
+1281,Prakasam,Urban,Paddy,Rabi,57,14.2,Red,High,0,1117,24,18009,5727,8405,6300,87600,51877,35723,85,61,46,Medium,67.3,Groundnut,Medium
+1282,Prakasam,Urban,Paddy,Kharif,23,2.2,Black,Medium,0,799,35,15656,18602,20308,10856,92426,67247,25179,88,95,48,Medium,79.65,Millets,Low
+1283,Prakasam,Rural South,Paddy,Rabi,44,8.7,Black,High,3,538,31,7934,17478,15088,7992,137441,89840,47601,87,88,80,Medium,67.25,Chilli,Medium
+1284,Prakasam,Rural South,Paddy,Kharif,53,4.6,Red,Low,3,710,33,5299,17104,14598,11781,128592,47865,80727,82,73,70,Medium,63.25,Cotton,Medium
+1285,Prakasam,Rural South,Paddy,Rabi,46,12.2,Black,Medium,1,961,32,7595,16835,25490,5924,113967,87292,26675,85,70,50,Medium,69.25,Millets,Medium
+1286,Prakasam,Rural North,Maize,Kharif,62,5.0,Alluvial,High,3,1160,38,13917,19121,11153,7253,114120,54641,59479,64,66,48,Medium,61.1,Paddy,Medium
+1287,Prakasam,Rural North,Maize,Kharif,36,3.1,Black,Low,0,947,28,5482,19173,12116,7601,73405,66977,6428,77,63,85,Medium,53.5,Chilli,High
+1288,Prakasam,Urban,Maize,Kharif,39,5.4,Loamy,Medium,3,910,26,22799,18405,10950,5148,151348,34159,117189,81,60,93,Medium,51.45,Millets,High
+1289,Prakasam,Rural North,Maize,Kharif,55,12.4,Black,Low,1,412,39,17750,13227,15586,4598,110436,88059,22377,75,57,52,Medium,60.6,Paddy,Medium
+1290,Prakasam,Urban,Maize,Kharif,29,11.4,Red,High,1,962,37,15633,3493,10484,6523,93202,93075,127,79,67,63,Medium,62.2,Maize,Medium
+1291,Prakasam,Urban,Groundnut,Kharif,32,6.5,Red,Low,3,648,26,16089,4967,6958,7824,136162,92294,43868,69,78,89,Medium,54.75,Groundnut,High
+1292,Prakasam,Rural North,Groundnut,Kharif,23,10.8,Loamy,Low,3,509,35,9414,11214,6293,9951,90497,71515,18982,95,77,91,Medium,62.9,Sugarcane,Medium
+1293,Prakasam,Rural South,Groundnut,Rabi,39,8.8,Loamy,High,4,955,29,7256,8079,19725,6844,84874,54461,30413,94,77,60,Medium,71.85,Millets,Medium
+1294,Prakasam,Rural North,Groundnut,Kharif,42,8.6,Loamy,Low,0,864,36,11221,19303,23070,4525,156161,54318,101843,61,94,94,Medium,56.05,Millets,High
+1295,Prakasam,Urban,Groundnut,Kharif,24,5.5,Red,Medium,1,1056,27,20904,9278,8235,2521,72616,98576,-25960,64,57,93,Medium,44.45,Chilli,High
+1296,Prakasam,Urban,Cotton,Kharif,35,10.2,Alluvial,High,3,938,26,20337,4989,16826,11142,66433,78018,-11585,74,93,85,Medium,62.95,Chilli,Medium
+1297,Prakasam,Urban,Cotton,Kharif,28,12.5,Alluvial,Low,1,1125,36,11208,9328,22242,12762,129339,35328,94011,64,74,44,Medium,65.1,Cotton,Medium
+1298,Prakasam,Rural South,Cotton,Rabi,28,9.0,Loamy,High,1,583,29,23021,16158,21537,7529,157793,43829,113964,82,84,84,Medium,62.9,Groundnut,Medium
+1299,Prakasam,Rural North,Cotton,Rabi,62,8.5,Alluvial,Medium,3,1014,34,24936,10887,23453,10939,178290,71307,106983,95,75,94,Medium,61.3,Cotton,Medium
+1300,Prakasam,Rural South,Cotton,Kharif,40,6.3,Alluvial,High,4,963,24,21961,7426,14890,2107,107187,89297,17890,88,80,40,Medium,76.8,Millets,Low
+1301,Prakasam,Rural South,Millets,Kharif,28,14.8,Red,Medium,0,619,38,16654,8115,9535,6341,161125,66170,94955,95,87,75,Medium,71.2,Red Gram,Medium
+1302,Prakasam,Rural South,Millets,Kharif,26,13.5,Alluvial,Low,2,655,39,10665,18999,27596,13515,166309,69361,96948,65,91,65,Medium,65.1,Maize,Medium
+1303,Prakasam,Rural North,Millets,Rabi,29,9.3,Loamy,Low,1,707,24,17533,4773,14987,10591,70286,37329,32957,81,77,92,Medium,57.7,Paddy,High
+1304,Prakasam,Rural South,Millets,Rabi,50,5.5,Alluvial,Low,4,978,40,7951,10277,19153,6747,125850,58940,66910,69,58,83,Medium,49.55,Chilli,High
+1305,Prakasam,Urban,Millets,Rabi,54,3.1,Loamy,Low,3,744,28,9419,18758,23327,5245,134899,36463,98436,95,80,56,Medium,74.45,Sugarcane,Medium
+1306,Prakasam,Rural South,Red Gram,Kharif,29,6.5,Black,Low,3,985,37,16969,14413,11241,7254,91760,39390,52370,77,82,60,Medium,67.65,Red Gram,Medium
+1307,Prakasam,Urban,Red Gram,Kharif,65,9.3,Black,Medium,2,424,28,7811,6682,29234,2893,105838,87961,17877,69,83,42,Medium,70.6,Cotton,Medium
+1308,Prakasam,Urban,Red Gram,Rabi,35,14.3,Red,Medium,4,551,30,11678,11475,22983,9913,104993,44585,60408,79,83,70,Medium,65.7,Groundnut,Medium
+1309,Prakasam,Urban,Red Gram,Rabi,34,10.7,Loamy,Low,4,1084,32,6739,18235,26455,2136,136415,99048,37367,62,71,50,Medium,61.55,Maize,Medium
+1310,Prakasam,Rural South,Red Gram,Rabi,36,6.4,Alluvial,High,3,677,40,8263,13336,20881,11782,173283,44141,129142,61,73,95,Medium,48.4,Maize,High
+1311,Prakasam,Rural North,Chilli,Rabi,32,3.6,Red,Medium,0,912,35,16531,14645,25487,6953,65210,62426,2784,93,74,61,Medium,70.15,Cotton,Medium
+1312,Prakasam,Rural North,Chilli,Kharif,31,14.9,Red,Medium,2,913,36,9497,5876,28917,8262,142023,63774,78249,84,56,75,Medium,56.5,Cotton,High
+1313,Prakasam,Urban,Chilli,Kharif,59,6.8,Loamy,Low,4,986,30,9525,13125,27561,13552,100944,73160,27784,88,89,48,Medium,77.55,Groundnut,Low
+1314,Prakasam,Urban,Chilli,Kharif,42,7.0,Black,Low,1,1188,24,15442,16567,18475,6970,101614,38888,62726,95,89,86,Medium,68.6,Sugarcane,Medium
+1315,Prakasam,Urban,Chilli,Rabi,60,11.4,Alluvial,High,4,1052,31,24541,10608,12566,13261,79917,54632,25285,66,63,51,Medium,59.85,Paddy,High
+1316,Prakasam,Rural North,Sugarcane,Rabi,52,6.0,Black,Medium,1,1104,29,11332,10414,6056,8694,125840,91441,34399,83,66,94,Medium,53.95,Paddy,High
+1317,Prakasam,Rural South,Sugarcane,Rabi,42,14.0,Black,Low,3,822,31,19010,16266,6370,11960,159323,56812,102511,64,66,68,Medium,55.1,Chilli,High
+1318,Prakasam,Urban,Sugarcane,Kharif,55,11.1,Red,High,4,803,36,6286,15694,21912,14536,128242,44328,83914,88,84,92,Medium,62.6,Paddy,Medium
+1319,Prakasam,Rural North,Sugarcane,Kharif,55,3.7,Alluvial,Medium,1,850,38,19801,5963,28679,10202,161407,67475,93932,89,65,67,Medium,63.8,Maize,Medium
+1320,Prakasam,Urban,Sugarcane,Rabi,59,3.5,Black,High,1,999,38,7955,11194,15619,13333,111520,84206,27314,80,83,41,Medium,74.75,Groundnut,Medium
+1321,Nellore,Rural South,Paddy,Rabi,54,11.1,Red,Low,4,526,29,17408,15471,6438,14587,152566,88903,63663,83,60,73,Low,58.15,Groundnut,High
+1322,Nellore,Rural North,Paddy,Rabi,50,13.8,Black,High,2,979,29,8852,7311,11647,2057,81249,48953,32296,71,58,66,Low,55.35,Millets,High
+1323,Nellore,Rural South,Paddy,Rabi,51,1.2,Red,Medium,3,909,38,7601,3215,13018,10967,139689,94679,45010,75,68,77,Low,56.95,Millets,High
+1324,Nellore,Urban,Paddy,Kharif,64,9.7,Red,Low,4,970,33,15849,5873,6606,3784,84227,49432,34795,63,77,42,Low,66.4,Chilli,Medium
+1325,Nellore,Urban,Paddy,Kharif,41,14.9,Alluvial,High,2,565,35,17417,5217,29852,9001,140096,53254,86842,89,92,63,Low,74.45,Maize,Medium
+1326,Nellore,Rural South,Maize,Kharif,61,5.1,Alluvial,Low,0,537,27,23722,5872,20848,13863,103150,99081,4069,86,88,53,Low,75.0,Millets,Low
+1327,Nellore,Rural North,Maize,Kharif,61,7.0,Alluvial,Medium,1,724,33,11342,3051,8873,2392,77001,95063,-18062,93,95,71,Low,74.5,Sugarcane,Medium
+1328,Nellore,Rural North,Maize,Kharif,22,9.8,Black,High,1,520,33,13336,5222,15085,6919,164800,84346,80454,86,57,61,Low,61.75,Red Gram,Medium
+1329,Nellore,Rural North,Maize,Rabi,65,11.7,Alluvial,High,3,516,39,6165,7448,20777,4545,104742,81910,22832,61,66,52,Low,58.85,Sugarcane,High
+1330,Nellore,Rural South,Maize,Rabi,57,13.5,Loamy,Medium,4,949,24,11824,13869,16586,3084,162759,84257,78502,63,88,59,Low,65.15,Groundnut,Medium
+1331,Nellore,Urban,Groundnut,Rabi,42,4.9,Loamy,Medium,0,431,32,18561,5844,21287,5893,142118,51753,90365,84,66,78,Low,59.1,Red Gram,High
+1332,Nellore,Urban,Groundnut,Kharif,50,7.3,Alluvial,Low,4,709,24,20815,19385,10048,5116,82939,44710,38229,83,57,89,Low,52.3,Red Gram,High
+1333,Nellore,Rural South,Groundnut,Kharif,35,13.9,Alluvial,High,0,1150,38,17700,6795,5134,7095,161650,72904,88746,69,61,92,Low,47.9,Paddy,High
+1334,Nellore,Rural South,Groundnut,Rabi,23,10.6,Alluvial,Low,4,1008,33,11876,13514,11571,5154,121194,36047,85147,66,88,89,Low,57.2,Millets,High
+1335,Nellore,Urban,Groundnut,Kharif,35,4.9,Red,Medium,4,726,35,23001,13436,13881,4319,95737,49571,46166,70,72,47,Low,65.6,Millets,Medium
+1336,Nellore,Urban,Cotton,Kharif,52,9.0,Alluvial,Low,0,575,27,17569,4762,7821,8987,140381,74399,65982,94,83,43,Low,79.05,Chilli,Low
+1337,Nellore,Urban,Cotton,Kharif,51,3.5,Loamy,High,4,1010,28,8044,18344,8187,9464,140781,76612,64169,79,76,92,Low,56.65,Millets,High
+1338,Nellore,Rural North,Cotton,Rabi,33,10.6,Loamy,Medium,2,1127,34,19853,18974,5991,3070,90368,59333,31035,69,94,56,Low,70.25,Sugarcane,Medium
+1339,Nellore,Rural North,Cotton,Kharif,42,2.6,Black,Medium,4,890,26,14899,18105,18133,11675,96996,75693,21303,68,87,46,Low,70.45,Chilli,Medium
+1340,Nellore,Rural South,Cotton,Rabi,49,4.3,Black,High,4,649,34,22843,10738,10671,12856,123225,80307,42918,64,76,53,Low,63.1,Maize,Medium
+1341,Nellore,Rural North,Millets,Kharif,41,11.4,Loamy,High,3,1128,26,24603,6563,27462,11771,74984,90674,-15690,80,90,46,Low,75.7,Chilli,Low
+1342,Nellore,Rural South,Millets,Kharif,31,5.6,Red,High,1,1060,38,22408,12551,17778,12085,71866,58522,13344,68,92,88,Low,59.6,Sugarcane,High
+1343,Nellore,Rural South,Millets,Kharif,61,3.7,Alluvial,Medium,4,1097,36,9179,12639,7045,8049,134747,69917,64830,87,77,45,Low,73.9,Paddy,Medium
+1344,Nellore,Rural South,Millets,Rabi,62,1.0,Red,Medium,2,973,36,18304,15503,19260,10931,172885,66989,105896,61,70,67,Low,55.75,Cotton,High
+1345,Nellore,Rural North,Millets,Kharif,30,10.3,Black,Low,0,886,26,5514,7718,28636,9974,132800,80409,52391,83,81,49,Low,72.7,Chilli,Medium
+1346,Nellore,Rural South,Red Gram,Kharif,51,14.6,Black,Low,4,539,37,23089,17747,17606,7821,144180,84507,59673,89,93,67,Low,73.6,Cotton,Medium
+1347,Nellore,Rural South,Red Gram,Rabi,24,3.6,Loamy,Low,0,1019,39,17077,6708,24014,9889,170992,61031,109961,92,72,66,Low,67.6,Maize,Medium
+1348,Nellore,Urban,Red Gram,Kharif,52,3.0,Alluvial,High,0,1148,33,6729,14257,22531,14755,120940,97757,23183,65,88,79,Low,59.85,Paddy,High
+1349,Nellore,Urban,Red Gram,Rabi,58,7.6,Alluvial,Medium,2,924,25,20504,8540,23771,2845,115183,76257,38926,78,73,50,Low,67.85,Millets,Medium
+1350,Nellore,Rural North,Red Gram,Rabi,30,12.3,Alluvial,Low,4,1039,32,14018,11419,5465,14147,123538,40814,82724,68,87,44,Low,71.05,Maize,Medium
+1351,Nellore,Rural South,Chilli,Kharif,53,9.5,Black,High,1,1005,40,6084,14234,7765,4376,146396,88543,57853,83,66,56,Low,65.35,Groundnut,Medium
+1352,Nellore,Rural South,Chilli,Rabi,25,12.7,Loamy,Medium,2,1170,27,6721,8491,20204,8533,91188,87695,3493,70,68,76,Low,55.5,Sugarcane,High
+1353,Nellore,Rural South,Chilli,Rabi,22,5.2,Black,High,2,1164,38,17517,13344,22375,13188,109781,81127,28654,90,71,49,Low,71.65,Paddy,Medium
+1354,Nellore,Rural North,Chilli,Kharif,38,2.4,Alluvial,High,4,944,36,20109,10923,29061,13008,170656,86595,84061,77,76,57,Low,66.45,Cotton,Medium
+1355,Nellore,Rural North,Chilli,Kharif,55,8.3,Black,High,0,1093,38,16518,10189,28765,6641,101060,31386,69674,60,59,40,Low,59.65,Millets,High
+1356,Nellore,Rural South,Sugarcane,Kharif,46,3.7,Red,High,4,424,29,8632,9037,13301,6826,67455,58419,9036,67,62,45,Low,61.65,Sugarcane,Medium
+1357,Nellore,Urban,Sugarcane,Rabi,25,10.2,Loamy,High,3,477,36,15900,4968,13461,6336,96226,85965,10261,80,71,50,Low,67.85,Groundnut,Medium
+1358,Nellore,Rural North,Sugarcane,Kharif,61,7.2,Loamy,Low,0,903,38,13486,6384,6142,3194,83388,94494,-11106,66,64,74,Low,53.3,Maize,High
+1359,Nellore,Urban,Sugarcane,Rabi,39,9.0,Red,Medium,1,656,34,17823,3121,21888,13593,177507,95234,82273,69,95,40,Low,75.4,Sugarcane,Low
+1360,Nellore,Rural North,Sugarcane,Kharif,58,7.7,Red,High,4,813,35,15926,12923,18127,2904,130795,59602,71193,60,79,84,Low,53.45,Maize,High
+1361,Kurnool,Urban,Paddy,Rabi,64,6.1,Loamy,Low,1,748,33,17782,6498,25664,13285,159674,68005,91669,72,66,75,High,55.8,Red Gram,High
+1362,Kurnool,Rural South,Paddy,Kharif,53,7.8,Black,Medium,3,1047,26,22712,13083,21373,10748,78342,34679,43663,72,56,86,High,49.0,Sugarcane,High
+1363,Kurnool,Urban,Paddy,Rabi,65,14.5,Alluvial,Low,4,416,28,23984,10634,7360,2604,67347,74265,-6918,62,80,47,High,65.6,Groundnut,Medium
+1364,Kurnool,Urban,Paddy,Rabi,28,7.8,Red,Medium,3,419,29,24367,5095,8484,3870,91808,47109,44699,60,66,80,High,50.1,Sugarcane,High
+1365,Kurnool,Rural South,Paddy,Rabi,42,9.3,Red,Low,0,1030,28,15537,9987,6493,11717,165441,56560,108881,87,76,91,High,59.75,Groundnut,High
+1366,Kurnool,Urban,Maize,Rabi,37,5.7,Black,Medium,4,523,25,9370,6275,25715,12034,159293,84415,74878,70,78,75,High,59.3,Chilli,High
+1367,Kurnool,Rural South,Maize,Rabi,48,11.9,Red,Medium,3,416,28,11755,7688,25965,6439,60832,30946,29886,71,60,85,High,50.35,Sugarcane,High
+1368,Kurnool,Rural South,Maize,Rabi,44,6.8,Red,High,3,578,24,23275,10721,11288,3925,138154,53593,84561,91,94,45,High,81.25,Maize,Low
+1369,Kurnool,Urban,Maize,Kharif,65,9.7,Black,High,3,1179,39,10777,8235,26959,2706,120845,57277,63568,77,58,52,High,61.65,Paddy,Medium
+1370,Kurnool,Rural South,Maize,Kharif,56,10.0,Loamy,Low,1,691,29,5952,18894,21872,3901,92949,73816,19133,89,57,46,High,67.3,Maize,Medium
+1371,Kurnool,Urban,Groundnut,Rabi,36,13.5,Alluvial,Medium,0,1138,31,18519,9552,17305,5615,114927,56050,58877,80,69,89,High,55.45,Maize,High
+1372,Kurnool,Rural North,Groundnut,Kharif,51,7.6,Loamy,Low,1,896,35,13837,9626,16006,4084,78997,58333,20664,89,66,64,High,65.05,Paddy,Medium
+1373,Kurnool,Rural North,Groundnut,Kharif,40,10.7,Black,Medium,4,461,29,10568,10526,7833,8745,74563,91018,-16455,89,81,50,High,74.5,Sugarcane,Medium
+1374,Kurnool,Rural North,Groundnut,Kharif,37,13.1,Loamy,High,2,621,37,23987,10287,24391,4440,169705,90655,79050,77,55,86,High,50.4,Paddy,High
+1375,Kurnool,Rural North,Groundnut,Rabi,28,6.8,Loamy,Low,3,445,39,12881,5722,23300,14338,156138,96088,60050,62,82,73,High,58.5,Paddy,High
+1376,Kurnool,Rural North,Cotton,Rabi,32,10.7,Black,Low,3,816,24,19904,18196,9542,13520,106976,68769,38207,75,60,41,High,64.95,Chilli,Medium
+1377,Kurnool,Rural North,Cotton,Kharif,40,3.6,Loamy,High,3,779,32,22774,9787,27435,3326,152261,30178,122083,64,79,84,High,54.85,Red Gram,High
+1378,Kurnool,Rural North,Cotton,Kharif,45,11.3,Alluvial,High,2,456,29,23310,5195,23374,13621,176389,36758,139631,67,79,63,High,62.2,Cotton,Medium
+1379,Kurnool,Rural North,Cotton,Rabi,54,2.9,Red,Low,3,742,32,6784,5076,17216,7656,145070,92717,52353,73,69,60,High,61.7,Sugarcane,Medium
+1380,Kurnool,Rural South,Cotton,Rabi,65,7.8,Loamy,Low,0,939,30,20003,5860,7627,8400,153038,99717,53321,94,73,68,High,68.05,Groundnut,Medium
+1381,Kurnool,Urban,Millets,Kharif,40,5.0,Black,Low,3,478,28,20528,14360,18766,9272,96168,44683,51485,69,86,49,High,69.55,Paddy,Medium
+1382,Kurnool,Rural North,Millets,Rabi,53,5.1,Black,Low,4,464,40,22972,17590,20007,6982,169438,98107,71331,81,81,77,High,63.6,Groundnut,Medium
+1383,Kurnool,Urban,Millets,Kharif,44,13.6,Alluvial,Low,2,713,38,10451,8268,28324,10770,89724,93470,-3746,83,73,89,High,57.9,Millets,High
+1384,Kurnool,Rural South,Millets,Kharif,50,3.6,Black,High,2,579,35,11045,9722,23431,13585,81135,61182,19953,67,57,60,High,55.4,Paddy,High
+1385,Kurnool,Urban,Millets,Rabi,53,10.3,Alluvial,Low,1,752,38,15492,8113,5140,14099,118776,51311,67465,94,74,47,High,74.7,Red Gram,Medium
+1386,Kurnool,Urban,Red Gram,Rabi,24,10.1,Alluvial,Medium,1,702,27,15095,3812,18160,12117,158849,49278,109571,88,76,84,High,62.2,Cotton,Medium
+1387,Kurnool,Rural North,Red Gram,Kharif,23,7.2,Red,Medium,0,494,38,7863,19770,17924,5185,139711,55578,84133,93,69,90,High,59.7,Sugarcane,High
+1388,Kurnool,Rural North,Red Gram,Rabi,46,5.4,Red,High,2,1019,24,14327,14302,16513,7047,179071,77325,101746,85,64,85,High,56.65,Sugarcane,High
+1389,Kurnool,Rural South,Red Gram,Rabi,48,13.2,Loamy,Low,1,489,26,9706,9808,14936,9776,157193,84474,72719,88,73,50,High,71.35,Red Gram,Medium
+1390,Kurnool,Rural South,Red Gram,Rabi,58,1.9,Red,Medium,1,1004,30,11095,15509,14485,11074,60867,83668,-22801,77,81,51,High,70.0,Sugarcane,Medium
+1391,Kurnool,Urban,Chilli,Kharif,38,1.6,Alluvial,High,2,709,39,9069,12426,18669,4938,124762,90745,34017,74,56,90,High,48.5,Sugarcane,High
+1392,Kurnool,Rural South,Chilli,Rabi,59,13.7,Red,Low,3,1060,37,13451,18598,27749,3959,75644,66335,9309,91,59,78,High,59.1,Red Gram,High
+1393,Kurnool,Rural South,Chilli,Kharif,44,8.2,Alluvial,Low,1,989,25,13934,14834,18746,12424,81344,37669,43675,69,75,69,High,59.7,Red Gram,High
+1394,Kurnool,Urban,Chilli,Rabi,42,1.7,Red,High,2,698,32,16879,6140,22511,11503,127353,55403,71950,71,61,78,High,52.8,Red Gram,High
+1395,Kurnool,Urban,Chilli,Kharif,31,12.5,Alluvial,Low,4,413,31,11174,6734,18675,9544,108891,93556,15335,86,76,50,High,71.7,Maize,Medium
+1396,Kurnool,Rural North,Sugarcane,Rabi,33,2.6,Loamy,Low,2,534,24,8886,10286,9217,13374,105640,70838,34802,83,63,92,High,53.5,Groundnut,High
+1397,Kurnool,Urban,Sugarcane,Rabi,49,10.6,Black,Low,0,714,30,8532,4074,26619,10412,77067,40302,36765,87,62,44,High,68.95,Paddy,Medium
+1398,Kurnool,Urban,Sugarcane,Kharif,33,7.6,Red,Low,2,659,24,7974,7769,29451,6544,99537,31346,68191,66,62,78,High,51.4,Red Gram,High
+1399,Kurnool,Urban,Sugarcane,Kharif,34,5.9,Black,High,2,912,29,22600,3141,28768,3616,126179,38957,87222,66,92,88,High,58.9,Cotton,High
+1400,Kurnool,Rural North,Sugarcane,Rabi,49,13.9,Alluvial,Medium,1,1124,40,12456,16355,8697,14474,151505,54264,97241,88,61,51,High,66.85,Red Gram,Medium
+1401,Anantapur,Urban,Paddy,Kharif,42,2.7,Black,High,3,512,27,17608,12293,19973,11836,124987,77349,47638,78,90,86,High,63.0,Millets,Medium
+1402,Anantapur,Rural North,Paddy,Rabi,33,10.6,Loamy,Low,0,854,39,8446,15988,19354,10563,98088,86093,11995,72,59,93,High,47.95,Maize,High
+1403,Anantapur,Rural North,Paddy,Kharif,60,2.7,Red,Medium,3,804,27,12630,16916,28763,10177,157180,52114,105066,64,78,52,High,64.1,Millets,Medium
+1404,Anantapur,Rural South,Paddy,Rabi,53,11.7,Alluvial,High,4,1184,32,9829,17897,8540,4001,159130,82459,76671,82,85,82,High,63.85,Millets,Medium
+1405,Anantapur,Rural South,Paddy,Kharif,33,7.9,Black,High,3,636,34,10004,12920,25380,12211,63895,43055,20840,63,59,71,High,51.4,Maize,High
+1406,Anantapur,Rural North,Maize,Rabi,54,11.6,Loamy,High,2,1076,34,22712,3579,6035,9051,163904,91082,72822,72,73,82,High,56.15,Maize,High
+1407,Anantapur,Rural South,Maize,Rabi,32,6.4,Loamy,Medium,3,722,37,9406,13238,28452,8374,120248,34716,85532,62,66,75,High,52.3,Sugarcane,High
+1408,Anantapur,Urban,Maize,Kharif,47,11.7,Loamy,High,2,982,39,24367,15379,25215,13083,146517,91580,54937,90,90,94,High,64.8,Red Gram,Medium
+1409,Anantapur,Rural South,Maize,Kharif,62,11.7,Red,Medium,2,691,36,8189,17029,16309,7855,63689,35913,27776,68,78,62,High,62.5,Chilli,Medium
+1410,Anantapur,Rural North,Maize,Kharif,43,5.9,Black,Low,1,1077,24,22642,13686,6224,9551,90752,70907,19845,65,59,95,High,44.9,Chilli,High
+1411,Anantapur,Rural South,Groundnut,Rabi,42,9.0,Red,Medium,4,831,27,21002,6278,27638,13061,151220,91564,59656,61,75,64,High,58.4,Cotton,High
+1412,Anantapur,Rural North,Groundnut,Kharif,56,5.7,Alluvial,High,1,914,33,13688,4557,14742,11396,81840,69258,12582,83,82,52,High,72.15,Chilli,Medium
+1413,Anantapur,Rural South,Groundnut,Rabi,49,12.3,Red,High,1,1039,35,7512,12890,21536,6913,154071,42416,111655,81,72,44,High,70.35,Chilli,Medium
+1414,Anantapur,Rural South,Groundnut,Kharif,23,10.3,Loamy,Low,4,720,29,23902,19357,11978,12826,112730,62933,49797,92,84,82,High,67.0,Sugarcane,Medium
+1415,Anantapur,Rural North,Groundnut,Kharif,37,4.8,Loamy,High,1,1053,33,19266,16443,15441,3055,134202,37848,96354,93,67,63,High,67.1,Cotton,Medium
+1416,Anantapur,Urban,Cotton,Kharif,23,12.8,Black,Medium,1,673,33,20209,18905,23344,9145,93612,60950,32662,85,70,47,High,70.15,Chilli,Medium
+1417,Anantapur,Rural North,Cotton,Kharif,63,10.1,Black,Low,0,437,39,5652,4812,7750,7143,95744,47882,47862,61,71,90,High,49.2,Millets,High
+1418,Anantapur,Rural South,Cotton,Kharif,55,13.1,Red,Medium,4,816,40,13251,19267,7957,5900,112021,48423,63598,75,62,76,High,55.15,Maize,High
+1419,Anantapur,Urban,Cotton,Kharif,35,11.8,Loamy,Medium,2,720,38,18381,11333,24316,2916,165623,60924,104699,87,68,49,High,69.55,Sugarcane,Medium
+1420,Anantapur,Urban,Cotton,Rabi,52,8.5,Alluvial,Low,2,1116,33,5690,4140,29230,12849,131531,85545,45986,90,70,57,High,68.9,Paddy,Medium
+1421,Anantapur,Rural North,Millets,Kharif,56,10.7,Alluvial,Low,1,1087,38,17729,3257,17877,6186,132447,80422,52025,79,95,84,High,65.7,Millets,Medium
+1422,Anantapur,Rural South,Millets,Rabi,24,2.3,Alluvial,Low,2,1174,26,21111,18436,29148,8765,87575,51001,36574,88,95,60,High,76.05,Red Gram,Low
+1423,Anantapur,Rural South,Millets,Rabi,51,11.0,Alluvial,Low,0,502,25,11020,17529,26007,4229,126366,38698,87668,82,81,78,High,63.65,Paddy,Medium
+1424,Anantapur,Rural South,Millets,Kharif,60,6.6,Alluvial,Medium,3,1043,34,19794,18675,29090,4187,135472,40778,94694,67,65,55,High,59.7,Millets,High
+1425,Anantapur,Rural North,Millets,Rabi,58,3.4,Alluvial,Medium,1,1007,24,5752,10494,7915,9576,86039,41062,44977,86,78,51,High,72.1,Cotton,Medium
+1426,Anantapur,Rural North,Red Gram,Kharif,58,4.7,Loamy,Low,0,572,24,22230,17259,19867,13036,141003,86217,54786,76,64,45,High,65.5,Sugarcane,Medium
+1427,Anantapur,Urban,Red Gram,Rabi,35,2.7,Black,Low,4,1130,30,14272,9205,18707,4955,172975,64891,108084,78,86,64,High,68.2,Chilli,Medium
+1428,Anantapur,Rural South,Red Gram,Rabi,27,12.1,Alluvial,Medium,0,429,39,9364,13592,27708,8513,90865,89110,1755,75,78,77,High,60.45,Cotton,Medium
+1429,Anantapur,Rural North,Red Gram,Kharif,52,11.0,Alluvial,Medium,2,1125,25,5175,11311,21532,12152,69575,42488,27087,95,58,43,High,70.65,Chilli,Medium
+1430,Anantapur,Rural South,Red Gram,Rabi,43,5.2,Alluvial,High,3,804,28,7937,13397,28273,10690,77332,35390,41942,71,71,50,High,64.7,Chilli,Medium
+1431,Anantapur,Rural North,Chilli,Rabi,61,3.0,Red,Medium,2,519,40,15256,17279,10406,7169,76760,95432,-18672,77,78,67,High,64.15,Sugarcane,Medium
+1432,Anantapur,Urban,Chilli,Kharif,52,11.7,Loamy,High,2,554,29,20307,17300,8801,10108,66975,54762,12213,69,58,54,High,58.25,Paddy,High
+1433,Anantapur,Rural North,Chilli,Kharif,35,7.2,Loamy,High,2,1126,29,10514,19670,13938,11228,119999,94616,25383,67,64,47,High,61.75,Cotton,Medium
+1434,Anantapur,Urban,Chilli,Rabi,23,9.2,Black,High,2,404,27,17916,15240,24344,3737,114580,40070,74510,75,86,83,High,61.45,Red Gram,Medium
+1435,Anantapur,Rural South,Chilli,Rabi,42,3.2,Loamy,Medium,4,483,28,11926,4595,26090,6635,119513,65300,54213,60,76,42,High,65.0,Red Gram,Medium
+1436,Anantapur,Rural North,Sugarcane,Kharif,23,12.2,Loamy,Low,1,1161,29,17730,16185,14336,12603,72130,82279,-10149,76,66,55,High,63.2,Groundnut,Medium
+1437,Anantapur,Rural North,Sugarcane,Kharif,53,2.7,Alluvial,Medium,3,902,36,20611,11797,23450,11835,178454,47208,131246,82,61,93,High,52.15,Chilli,High
+1438,Anantapur,Rural North,Sugarcane,Rabi,65,2.3,Black,Medium,1,832,28,21230,5751,14525,9671,116899,85838,31061,65,57,72,High,51.1,Chilli,High
+1439,Anantapur,Rural North,Sugarcane,Kharif,57,2.1,Black,Medium,0,889,25,21823,6526,21733,8961,76749,69375,7374,75,88,67,High,66.95,Chilli,Medium
+1440,Anantapur,Urban,Sugarcane,Rabi,33,2.3,Alluvial,High,1,1076,36,6483,5729,18639,13540,106590,63405,43185,65,87,41,High,70.9,Millets,Medium
+1441,Kadapa,Urban,Paddy,Kharif,60,5.4,Loamy,Medium,2,1141,27,19214,3587,5191,8470,141764,64743,77021,81,66,53,High,65.55,Maize,Medium
+1442,Kadapa,Rural South,Paddy,Rabi,65,1.2,Loamy,Medium,3,1071,33,7871,7098,9427,2227,150676,83096,67580,91,74,79,High,64.05,Cotton,Medium
+1443,Kadapa,Urban,Paddy,Kharif,49,2.6,Black,High,4,416,30,7821,12860,20185,4427,172592,33514,139078,73,85,81,High,61.0,Sugarcane,Medium
+1444,Kadapa,Rural North,Paddy,Kharif,34,6.9,Black,Low,2,519,36,6668,13939,5258,3682,156833,88361,68472,91,85,41,High,79.3,Chilli,Low
+1445,Kadapa,Rural South,Paddy,Rabi,36,14.7,Alluvial,High,0,907,40,5623,16828,23887,7174,64851,93897,-29046,85,86,72,High,68.25,Maize,Medium
+1446,Kadapa,Rural North,Maize,Kharif,32,4.7,Loamy,Medium,2,1063,30,20376,14267,19356,5802,75327,94852,-19525,82,83,84,High,62.55,Cotton,Medium
+1447,Kadapa,Rural South,Maize,Rabi,52,9.2,Loamy,Medium,1,1101,30,14255,5824,26858,9911,77191,68455,8736,84,81,93,High,59.85,Groundnut,High
+1448,Kadapa,Urban,Maize,Kharif,23,3.4,Loamy,High,2,560,32,16699,8197,10725,10248,73225,84523,-11298,91,74,55,High,71.25,Paddy,Medium
+1449,Kadapa,Rural North,Maize,Rabi,43,12.3,Red,Medium,2,745,25,23252,11765,9953,13307,140945,59712,81233,67,90,54,High,68.75,Maize,Medium
+1450,Kadapa,Urban,Maize,Kharif,62,10.9,Red,Medium,0,848,30,16850,8145,28866,6786,73879,43352,30527,95,57,72,High,61.6,Sugarcane,Medium
+1451,Kadapa,Urban,Groundnut,Rabi,48,11.7,Red,High,0,910,31,20521,14184,14396,10274,80223,77675,2548,81,63,47,High,66.3,Groundnut,Medium
+1452,Kadapa,Urban,Groundnut,Kharif,49,2.2,Loamy,High,3,781,37,20032,19913,27354,7927,107270,62171,45099,69,88,66,High,65.15,Paddy,Medium
+1453,Kadapa,Urban,Groundnut,Rabi,25,7.2,Red,Low,3,1188,25,9946,4894,25696,13687,71112,74342,-3230,80,80,89,High,59.3,Millets,High
+1454,Kadapa,Rural North,Groundnut,Kharif,47,6.9,Alluvial,High,3,1097,30,22839,17488,27854,7656,154575,71116,83459,82,55,92,High,50.35,Chilli,High
+1455,Kadapa,Rural South,Groundnut,Rabi,35,11.9,Red,Low,0,708,40,23080,13231,22083,7582,130442,73842,56600,84,63,73,High,59.55,Groundnut,High
+1456,Kadapa,Rural South,Cotton,Kharif,45,1.3,Alluvial,High,2,952,40,16615,7057,6564,14395,91632,69838,21794,87,87,47,High,76.8,Maize,Low
+1457,Kadapa,Rural South,Cotton,Kharif,44,7.3,Red,High,2,986,33,23768,7586,28407,8187,119394,74430,44964,75,92,76,High,65.65,Cotton,Medium
+1458,Kadapa,Rural South,Cotton,Rabi,48,2.5,Black,High,0,928,26,7037,16922,9261,9802,167851,77352,90499,89,61,49,High,67.8,Cotton,Medium
+1459,Kadapa,Rural North,Cotton,Rabi,50,7.2,Loamy,High,3,778,37,10336,7729,21573,4082,137101,98019,39082,85,71,77,High,61.5,Sugarcane,Medium
+1460,Kadapa,Rural South,Cotton,Kharif,57,11.0,Red,High,2,532,27,24713,16389,8615,3980,151025,57871,93154,89,85,42,High,78.3,Red Gram,Low
+1461,Kadapa,Rural North,Millets,Rabi,23,9.0,Black,High,1,441,28,24320,16820,6594,6999,75432,78688,-3256,79,78,59,High,67.25,Millets,Medium
+1462,Kadapa,Rural North,Millets,Rabi,58,4.0,Red,Medium,3,1157,34,17363,18572,28594,11923,76033,75698,335,64,57,66,High,52.55,Groundnut,High
+1463,Kadapa,Rural South,Millets,Rabi,27,11.7,Loamy,High,4,916,37,17688,10629,17956,7554,159834,88973,70861,88,64,95,High,54.7,Paddy,High
+1464,Kadapa,Rural South,Millets,Rabi,57,14.4,Alluvial,High,0,853,26,11305,4732,23685,10548,144661,41603,103058,70,56,76,High,51.3,Cotton,High
+1465,Kadapa,Urban,Millets,Kharif,59,11.5,Red,Low,3,914,26,22483,13499,18166,11648,146278,99711,46567,71,56,57,High,57.35,Paddy,High
+1466,Kadapa,Rural North,Red Gram,Rabi,27,7.9,Loamy,Medium,0,423,27,22753,8510,14350,4359,83659,84386,-727,61,88,60,High,64.15,Groundnut,Medium
+1467,Kadapa,Urban,Red Gram,Kharif,25,4.6,Alluvial,Low,2,491,36,8235,13487,9668,8763,113382,52176,61206,63,94,60,High,66.95,Red Gram,Medium
+1468,Kadapa,Rural South,Red Gram,Rabi,29,4.6,Black,Low,2,523,25,15431,18231,23124,8669,91407,60997,30410,91,87,88,High,65.9,Maize,Medium
+1469,Kadapa,Rural South,Red Gram,Kharif,37,7.8,Black,High,4,817,28,14981,16328,19613,3374,179765,32440,147325,77,90,77,High,65.35,Cotton,Medium
+1470,Kadapa,Rural North,Red Gram,Kharif,22,12.0,Black,Medium,3,545,33,10484,3017,6971,9900,162501,62133,100368,94,82,75,High,69.1,Millets,Medium
+1471,Kadapa,Urban,Chilli,Kharif,41,9.4,Alluvial,Medium,0,1096,36,9029,7576,28759,11117,170420,57886,112534,92,73,42,High,75.15,Millets,Low
+1472,Kadapa,Urban,Chilli,Rabi,43,13.3,Alluvial,High,1,615,38,24644,13762,5520,13335,175858,74909,100949,76,83,57,High,68.55,Groundnut,Medium
+1473,Kadapa,Rural South,Chilli,Rabi,47,10.1,Loamy,High,4,402,26,7540,4014,27007,9293,60560,31255,29305,71,81,75,High,60.7,Maize,Medium
+1474,Kadapa,Rural North,Chilli,Kharif,50,5.9,Alluvial,High,0,785,31,5648,12212,27300,13619,110692,53224,57468,60,62,69,High,52.0,Red Gram,High
+1475,Kadapa,Urban,Chilli,Rabi,53,3.7,Alluvial,High,4,1028,30,5233,9425,25920,8489,165960,58986,106974,74,86,63,High,67.1,Maize,Medium
+1476,Kadapa,Urban,Sugarcane,Kharif,30,13.2,Loamy,High,2,982,31,22140,11989,11286,13108,82344,55397,26947,71,59,77,High,52.4,Paddy,High
+1477,Kadapa,Rural South,Sugarcane,Kharif,42,14.9,Alluvial,High,3,1109,37,13979,6988,27287,10491,149218,89497,59721,60,82,81,High,55.4,Sugarcane,High
+1478,Kadapa,Rural North,Sugarcane,Kharif,47,7.9,Black,Low,1,929,34,7680,3831,29164,5696,66155,66429,-274,86,89,68,High,70.85,Chilli,Medium
+1479,Kadapa,Urban,Sugarcane,Kharif,52,14.4,Black,Low,3,655,24,24416,13954,13205,6049,103152,70737,32415,64,95,80,High,61.65,Maize,Medium
+1480,Kadapa,Rural North,Sugarcane,Kharif,62,7.6,Alluvial,Low,3,748,27,7802,4988,6092,8183,128114,61030,67084,64,93,79,High,61.25,Red Gram,Medium
+1481,Chittoor,Rural South,Paddy,Rabi,26,13.5,Black,Low,0,1110,25,23325,4710,14663,8249,68126,87923,-19797,63,74,79,Medium,54.25,Chilli,High
+1482,Chittoor,Rural North,Paddy,Kharif,43,2.3,Black,Medium,0,1170,38,21948,13754,24261,5153,173322,31390,141932,89,79,69,Medium,68.1,Maize,Medium
+1483,Chittoor,Rural North,Paddy,Rabi,48,2.4,Red,High,3,1009,38,11092,10967,9511,2722,137710,55377,82333,68,95,72,Medium,65.45,Paddy,Medium
+1484,Chittoor,Rural South,Paddy,Rabi,40,2.8,Alluvial,Medium,2,998,24,21963,7738,6878,5889,100788,49087,51701,69,85,59,Medium,66.2,Paddy,Medium
+1485,Chittoor,Rural North,Paddy,Rabi,60,6.9,Black,Low,2,600,34,14818,16719,15768,4658,162926,38965,123961,81,67,82,Medium,57.2,Maize,High
+1486,Chittoor,Urban,Maize,Kharif,52,7.4,Black,Medium,2,443,36,11727,16117,11037,2110,60484,59232,1252,74,84,79,Medium,61.6,Red Gram,Medium
+1487,Chittoor,Rural South,Maize,Rabi,24,1.1,Red,Low,0,766,30,11482,12309,10706,5587,78664,68086,10578,88,67,80,Medium,60.25,Millets,Medium
+1488,Chittoor,Rural North,Maize,Kharif,23,11.1,Black,High,1,747,36,8636,14088,11889,6998,83401,55688,27713,61,66,93,Medium,46.55,Sugarcane,High
+1489,Chittoor,Urban,Maize,Kharif,34,4.4,Black,High,4,781,36,17263,13418,24646,9037,129065,86848,42217,64,62,49,Medium,59.4,Cotton,High
+1490,Chittoor,Urban,Maize,Rabi,30,13.9,Black,High,4,1181,39,11856,5667,20422,14959,171992,68559,103433,69,75,55,Medium,63.9,Maize,Medium
+1491,Chittoor,Rural South,Groundnut,Rabi,55,3.3,Alluvial,High,3,797,39,20524,11792,24044,8569,125350,98012,27338,89,66,60,Medium,66.25,Paddy,Medium
+1492,Chittoor,Rural South,Groundnut,Kharif,45,3.9,Black,Medium,2,607,26,9401,5753,14668,9282,111891,58651,53240,79,82,64,Medium,67.15,Red Gram,Medium
+1493,Chittoor,Rural North,Groundnut,Rabi,42,4.2,Alluvial,Medium,2,442,36,5809,8884,19473,5830,115850,89133,26717,89,82,66,Medium,70.05,Millets,Medium
+1494,Chittoor,Urban,Groundnut,Rabi,36,10.0,Alluvial,Low,0,767,27,7337,14804,6254,10946,170441,95767,74674,92,89,81,Medium,69.05,Cotton,Medium
+1495,Chittoor,Rural South,Groundnut,Rabi,22,5.7,Alluvial,Medium,2,1091,33,16358,16232,18295,11501,99677,65974,33703,72,93,48,Medium,73.35,Paddy,Medium
+1496,Chittoor,Rural South,Cotton,Rabi,51,7.6,Loamy,Low,2,924,26,15258,9155,19050,14617,89829,59743,30086,73,85,54,Medium,69.1,Chilli,Medium
+1497,Chittoor,Urban,Cotton,Rabi,64,3.9,Red,High,2,860,34,12388,16734,18949,13235,109112,48212,60900,68,74,87,Medium,53.6,Chilli,High
+1498,Chittoor,Rural North,Cotton,Rabi,46,11.7,Alluvial,High,1,1107,36,7087,15662,11171,9778,102739,33046,69693,62,63,49,Medium,59.05,Maize,High
+1499,Chittoor,Urban,Cotton,Rabi,23,5.6,Alluvial,High,1,862,30,7277,15644,14300,5373,72221,52468,19753,66,90,51,Medium,69.3,Cotton,Medium
+1500,Chittoor,Rural North,Cotton,Rabi,47,5.1,Loamy,Low,1,936,27,9231,16710,20671,14175,67530,78319,-10789,93,55,50,Medium,66.8,Maize,Medium
+1501,Chittoor,Rural South,Millets,Rabi,59,6.4,Black,Low,1,611,40,20039,12025,11609,2121,100600,86649,13951,90,65,78,Medium,60.85,Groundnut,Medium
+1502,Chittoor,Rural South,Millets,Kharif,27,7.2,Black,High,2,808,38,16363,12746,17815,12043,128925,73108,55817,91,84,69,Medium,70.55,Groundnut,Medium
+1503,Chittoor,Rural North,Millets,Kharif,37,6.8,Loamy,High,1,583,32,22620,12564,26845,3093,120008,80418,39590,71,91,46,Medium,72.9,Cotton,Medium
+1504,Chittoor,Rural North,Millets,Rabi,50,13.7,Red,High,1,821,32,11795,19582,6462,9572,108330,40031,68299,66,87,89,Medium,56.85,Paddy,High
+1505,Chittoor,Urban,Millets,Kharif,38,2.0,Loamy,High,0,1111,28,15718,18212,20884,9558,109958,75043,34915,85,67,65,Medium,63.7,Maize,Medium
+1506,Chittoor,Urban,Red Gram,Kharif,33,2.2,Loamy,Low,2,1072,27,22519,15807,10519,3271,78383,91707,-13324,77,65,50,Medium,64.7,Paddy,Medium
+1507,Chittoor,Rural North,Red Gram,Kharif,62,10.5,Alluvial,Medium,4,557,27,17799,13103,19548,2858,83322,58399,24923,62,89,53,Medium,66.95,Paddy,Medium
+1508,Chittoor,Rural North,Red Gram,Kharif,22,1.7,Black,Low,2,786,30,7070,10227,8165,12880,109105,61265,47840,72,60,41,Medium,63.9,Groundnut,Medium
+1509,Chittoor,Urban,Red Gram,Kharif,56,11.1,Red,Medium,3,445,37,8958,10615,12005,3734,166905,72879,94026,80,90,80,Medium,65.5,Red Gram,Medium
+1510,Chittoor,Urban,Red Gram,Rabi,63,5.5,Alluvial,Medium,4,415,35,6439,5206,12161,8735,61570,81011,-19441,73,84,54,Medium,68.75,Millets,Medium
+1511,Chittoor,Rural North,Chilli,Kharif,43,11.7,Black,Low,1,911,34,20798,5212,15980,2289,93022,42418,50604,80,95,84,Medium,66.05,Sugarcane,Medium
+1512,Chittoor,Urban,Chilli,Rabi,37,6.4,Black,High,3,1055,31,7601,4963,9507,8136,125984,31742,94242,74,56,79,Medium,51.8,Sugarcane,High
+1513,Chittoor,Rural South,Chilli,Rabi,30,5.2,Black,Medium,2,555,34,6297,16595,26235,6726,144153,34968,109185,75,93,68,Medium,68.4,Paddy,Medium
+1514,Chittoor,Urban,Chilli,Kharif,60,4.2,Alluvial,Medium,3,1150,40,15539,9014,19495,12318,91752,56976,34776,94,58,82,Medium,58.6,Paddy,High
+1515,Chittoor,Urban,Chilli,Kharif,37,1.9,Black,Low,4,903,26,18967,18305,15206,4689,66829,48550,18279,73,63,45,Medium,64.1,Cotton,Medium
+1516,Chittoor,Rural North,Sugarcane,Rabi,27,4.4,Black,High,2,580,36,17377,8497,20424,9231,99728,67401,32327,88,95,52,Medium,78.45,Chilli,Low
+1517,Chittoor,Urban,Sugarcane,Rabi,60,8.1,Black,Medium,4,1152,28,23115,8757,13430,8233,167427,93176,74251,61,79,67,Medium,58.9,Sugarcane,High
+1518,Chittoor,Urban,Sugarcane,Kharif,22,5.3,Loamy,Medium,0,690,40,17263,19103,18256,8812,69429,73677,-4248,68,85,52,Medium,67.95,Chilli,Medium
+1519,Chittoor,Rural North,Sugarcane,Kharif,34,14.6,Loamy,Medium,3,782,32,16422,19698,28236,10005,100345,39336,61009,86,57,47,Medium,65.95,Red Gram,Medium
+1520,Chittoor,Rural North,Sugarcane,Kharif,64,10.8,Loamy,Medium,1,1066,32,24838,17924,27317,4414,156424,62347,94077,75,85,42,Medium,73.4,Millets,Medium
